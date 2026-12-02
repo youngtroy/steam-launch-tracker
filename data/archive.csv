@@ -124,7 +124,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,889,ok,2026-11-29T09:19:43.665Z
 4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,831,ok,2026-11-30T10:30:02.889Z
 4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,768,ok,2026-12-01T18:01:48.306Z
-4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,711,ok,2026-12-02T23:18:18.525Z
 4018610,A Game About Digging A Hole™ Together,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 4018610,A Game About Digging A Hole™ Together,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 4018610,A Game About Digging A Hole™ Together,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -239,6 +239,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2288340,ACE COMBAT 8: WINGS OF THEVE,2026-10-01,post_launch_reviews_total,2026-10-06,5,,not_collected,
 2288340,ACE COMBAT 8: WINGS OF THEVE,2026-10-01,post_launch_reviews_total,2026-10-07,6,,not_collected,
 2288340,ACE COMBAT 8: WINGS OF THEVE,2026-10-01,post_launch_reviews_total,2026-10-08,7,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-07,-7,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-08,-6,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-09,-5,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-10,-4,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-11,-3,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-12,-2,,not_collected,
+4929280,Act Normal,2026-12-14,pre_launch_wishlist_rank,2026-12-13,-1,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-14,0,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-15,1,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-16,2,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-17,3,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-18,4,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-19,5,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-20,6,,not_collected,
+4929280,Act Normal,2026-12-14,post_launch_reviews_total,2026-12-21,7,,not_collected,
 2887580,Active Matter,2026-09-15,pre_launch_wishlist_rank,2026-09-08,-7,76,ok,2026-09-08T06:29:26.822Z
 2887580,Active Matter,2026-09-15,pre_launch_wishlist_rank,2026-09-09,-6,74,ok,2026-09-09T06:35:39.394Z
 2887580,Active Matter,2026-09-15,pre_launch_wishlist_rank,2026-09-10,-5,72,ok,2026-09-10T06:35:56.513Z
@@ -275,7 +290,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2710920,Aeterna Lucis,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,933,ok,2026-11-29T09:19:43.665Z
 2710920,Aeterna Lucis,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,923,ok,2026-11-30T10:30:02.889Z
 2710920,Aeterna Lucis,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,894,ok,2026-12-01T18:01:48.306Z
-2710920,Aeterna Lucis,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+2710920,Aeterna Lucis,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,862,ok,2026-12-02T23:18:18.525Z
 2710920,Aeterna Lucis,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 2710920,Aeterna Lucis,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 2710920,Aeterna Lucis,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -289,7 +304,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,311,ok,2026-11-29T09:19:43.665Z
 4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,286,ok,2026-11-30T10:30:02.889Z
 4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,269,ok,2026-12-01T18:01:48.306Z
-4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,247,ok,2026-12-02T23:18:18.525Z
 4504970,AetherCycle,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 4504970,AetherCycle,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 4504970,AetherCycle,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -1214,7 +1229,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 1798230,ATMOSFAR,2026-10-29,post_launch_reviews_total,2026-11-03,5,,not_collected,
 1798230,ATMOSFAR,2026-10-29,post_launch_reviews_total,2026-11-04,6,,not_collected,
 1798230,ATMOSFAR,2026-10-29,post_launch_reviews_total,2026-11-05,7,,not_collected,
-2916700,Attack on Titan 3 / A.O.T. 3,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,,not_collected,
+2916700,Attack on Titan 3 / A.O.T. 3,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,199,ok,2026-12-02T23:18:18.525Z
 2916700,Attack on Titan 3 / A.O.T. 3,2026-12-09,pre_launch_wishlist_rank,2026-12-03,-6,,not_collected,
 2916700,Attack on Titan 3 / A.O.T. 3,2026-12-09,pre_launch_wishlist_rank,2026-12-04,-5,,not_collected,
 2916700,Attack on Titan 3 / A.O.T. 3,2026-12-09,pre_launch_wishlist_rank,2026-12-05,-4,,not_collected,
@@ -3494,6 +3509,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4672570,CORGI & WOOLLY - Little Horizon - Supporter Pack,2026-07-09,post_launch_reviews_total,2026-07-14,5,,not_collected,
 4672570,CORGI & WOOLLY - Little Horizon - Supporter Pack,2026-07-09,post_launch_reviews_total,2026-07-15,6,,not_collected,
 4672570,CORGI & WOOLLY - Little Horizon - Supporter Pack,2026-07-09,post_launch_reviews_total,2026-07-16,7,,not_collected,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-11-26,-7,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-11-27,-6,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-11-28,-5,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_in_captured_wishlist_ranking,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-06,3,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-07,4,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-08,5,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-09,6,,not_collected,
+5406740,Corner Cutters,2026-12-03,post_launch_reviews_total,2026-12-10,7,,not_collected,
 4853590,CORRUPT.EXE,2026-07-04,pre_launch_wishlist_rank,2026-06-27,-7,,not_collected,
 4853590,CORRUPT.EXE,2026-07-04,pre_launch_wishlist_rank,2026-06-28,-6,,not_collected,
 4853590,CORRUPT.EXE,2026-07-04,pre_launch_wishlist_rank,2026-06-29,-5,,not_collected,
@@ -3749,6 +3779,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4317690,Crimson Moon,2026-09-01,post_launch_reviews_total,2026-09-06,5,,not_collected,
 4317690,Crimson Moon,2026-09-01,post_launch_reviews_total,2026-09-07,6,,not_collected,
 4317690,Crimson Moon,2026-09-01,post_launch_reviews_total,2026-09-08,7,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-11-26,-7,1218,ok,2026-11-26T09:59:10.680Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-11-27,-6,1199,ok,2026-11-27T10:03:53.674Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-11-28,-5,1185,ok,2026-11-28T09:22:07.668Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,1171,ok,2026-11-29T09:19:43.665Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,1153,ok,2026-11-30T10:30:02.889Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,1133,ok,2026-12-01T18:01:48.306Z
+4768180,Cronos: Lazarus,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,1083,ok,2026-12-02T23:18:18.525Z
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-06,3,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-07,4,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-08,5,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-09,6,,not_collected,
+4768180,Cronos: Lazarus,2026-12-03,post_launch_reviews_total,2026-12-10,7,,not_collected,
 4310440,Crown Siege,2026-09-18,pre_launch_wishlist_rank,2026-09-11,-7,1599,ok,2026-09-11T06:35:06.487Z
 4310440,Crown Siege,2026-09-18,pre_launch_wishlist_rank,2026-09-12,-6,1575,ok,2026-09-12T06:24:09.542Z
 4310440,Crown Siege,2026-09-18,pre_launch_wishlist_rank,2026-09-13,-5,1555,ok,2026-09-13T06:42:46.465Z
@@ -4175,7 +4220,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4189120,Debauchery & Magic,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,273,ok,2026-11-29T09:19:43.665Z
 4189120,Debauchery & Magic,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,272,ok,2026-11-30T10:30:02.889Z
 4189120,Debauchery & Magic,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,272,ok,2026-12-01T18:01:48.306Z
-4189120,Debauchery & Magic,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+4189120,Debauchery & Magic,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,266,ok,2026-12-02T23:18:18.525Z
 4189120,Debauchery & Magic,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 4189120,Debauchery & Magic,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 4189120,Debauchery & Magic,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -4581,7 +4626,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4542740,Dinghai: The Ocean Pillar,2026-12-02,pre_launch_wishlist_rank,2026-11-29,-3,873,ok,2026-11-29T09:19:43.665Z
 4542740,Dinghai: The Ocean Pillar,2026-12-02,pre_launch_wishlist_rank,2026-11-30,-2,845,ok,2026-11-30T10:30:02.889Z
 4542740,Dinghai: The Ocean Pillar,2026-12-02,pre_launch_wishlist_rank,2026-12-01,-1,806,ok,2026-12-01T18:01:48.306Z
-4542740,Dinghai: The Ocean Pillar,2026-12-02,post_launch_reviews_total,2026-12-02,0,,not_collected,
+4542740,Dinghai: The Ocean Pillar,2026-12-02,post_launch_reviews_total,2026-12-02,0,,not_collected,2026-12-02T23:18:18.525Z
 4542740,Dinghai: The Ocean Pillar,2026-12-02,post_launch_reviews_total,2026-12-03,1,,not_collected,
 4542740,Dinghai: The Ocean Pillar,2026-12-02,post_launch_reviews_total,2026-12-04,2,,not_collected,
 4542740,Dinghai: The Ocean Pillar,2026-12-02,post_launch_reviews_total,2026-12-05,3,,not_collected,
@@ -4654,7 +4699,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,381,ok,2026-11-29T09:19:43.665Z
 5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,348,ok,2026-11-30T10:30:02.889Z
 5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,315,ok,2026-12-01T18:01:48.306Z
-5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,306,ok,2026-12-02T23:18:18.525Z
 5275590,Dirt Town,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 5275590,Dirt Town,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 5275590,Dirt Town,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -4970,7 +5015,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,329,ok,2026-11-29T09:19:43.665Z
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,321,ok,2026-11-30T10:30:02.889Z
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,314,ok,2026-12-01T18:01:48.306Z
-3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,310,ok,2026-12-02T23:18:18.525Z
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 3681610,DRAGON QUEST MONSTERS: The Withered World,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -5175,7 +5220,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4557030,DRUMP SIMULATOR,2026-07-03,post_launch_reviews_total,2026-07-09,6,,not_collected,
 4557030,DRUMP SIMULATOR,2026-07-03,post_launch_reviews_total,2026-07-10,7,,not_collected,
 4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,29,ok,2026-12-01T18:01:48.306Z
-4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,,not_collected,
+4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,28,ok,2026-12-02T23:18:18.525Z
 4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
 4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
 4150720,Drunken Goddess Reflux,2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
@@ -5225,7 +5270,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2870790,Dumpster Gang,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,146,ok,2026-11-29T09:19:43.665Z
 2870790,Dumpster Gang,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,138,ok,2026-11-30T10:30:02.889Z
 2870790,Dumpster Gang,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,134,ok,2026-12-01T18:01:48.306Z
-2870790,Dumpster Gang,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+2870790,Dumpster Gang,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,131,ok,2026-12-02T23:18:18.525Z
 2870790,Dumpster Gang,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 2870790,Dumpster Gang,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 2870790,Dumpster Gang,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -5495,7 +5540,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2738170,Edge of Memories,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,312,ok,2026-11-29T09:19:43.665Z
 2738170,Edge of Memories,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,310,ok,2026-11-30T10:30:02.889Z
 2738170,Edge of Memories,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,306,ok,2026-12-01T18:01:48.306Z
-2738170,Edge of Memories,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+2738170,Edge of Memories,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,297,ok,2026-12-02T23:18:18.525Z
 2738170,Edge of Memories,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 2738170,Edge of Memories,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 2738170,Edge of Memories,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -6021,7 +6066,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4461460,Fantasy Blacksmith Simulator,2026-12-02,pre_launch_wishlist_rank,2026-11-29,-3,425,ok,2026-11-29T09:19:43.665Z
 4461460,Fantasy Blacksmith Simulator,2026-12-02,pre_launch_wishlist_rank,2026-11-30,-2,412,ok,2026-11-30T10:30:02.889Z
 4461460,Fantasy Blacksmith Simulator,2026-12-02,pre_launch_wishlist_rank,2026-12-01,-1,400,ok,2026-12-01T18:01:48.306Z
-4461460,Fantasy Blacksmith Simulator,2026-12-02,post_launch_reviews_total,2026-12-02,0,,not_collected,
+4461460,Fantasy Blacksmith Simulator,2026-12-02,post_launch_reviews_total,2026-12-02,0,,not_collected,2026-12-02T23:18:18.525Z
 4461460,Fantasy Blacksmith Simulator,2026-12-02,post_launch_reviews_total,2026-12-03,1,,not_collected,
 4461460,Fantasy Blacksmith Simulator,2026-12-02,post_launch_reviews_total,2026-12-04,2,,not_collected,
 4461460,Fantasy Blacksmith Simulator,2026-12-02,post_launch_reviews_total,2026-12-05,3,,not_collected,
@@ -6091,7 +6136,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2985880,Farming Camp,2026-09-24,post_launch_reviews_total,2026-10-01,7,,not_collected,
 5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,543,ok,2026-11-30T10:30:02.889Z
 5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,541,ok,2026-12-01T18:01:48.306Z
-5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,535,ok,2026-12-02T23:18:18.525Z
 5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 5117550,Fart Together,2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -6659,6 +6704,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3917850,Football Referee Life Simulator 26,2026-11-13,post_launch_reviews_total,2026-11-18,5,,not_collected,
 3917850,Football Referee Life Simulator 26,2026-11-13,post_launch_reviews_total,2026-11-19,6,,not_collected,
 3917850,Football Referee Life Simulator 26,2026-11-13,post_launch_reviews_total,2026-11-20,7,,not_collected,
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-11-27,-7,1348,ok,2026-11-27T10:03:53.674Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-11-28,-6,1326,ok,2026-11-28T09:22:07.668Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,1301,ok,2026-11-29T09:19:43.665Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,1263,ok,2026-11-30T10:30:02.889Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,1220,ok,2026-12-01T18:01:48.306Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,1183,ok,2026-12-02T23:18:18.525Z
+757550,Football Story,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-06,2,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-07,3,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-08,4,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-09,5,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-10,6,,not_collected,
+757550,Football Story,2026-12-04,post_launch_reviews_total,2026-12-11,7,,not_collected,
 3765010,Forensics: Crime Scene Detective,2026-07-13,pre_launch_wishlist_rank,2026-07-06,-7,553,ok,2026-07-06T04:31:47.397Z
 3765010,Forensics: Crime Scene Detective,2026-07-13,pre_launch_wishlist_rank,2026-07-07,-6,541,ok,2026-07-07T05:48:04.813Z
 3765010,Forensics: Crime Scene Detective,2026-07-13,pre_launch_wishlist_rank,2026-07-08,-5,526,ok,2026-07-08T04:50:41.299Z
@@ -6764,6 +6824,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3560110,Fracture Point,2026-09-04,post_launch_reviews_total,2026-09-09,5,,not_collected,
 3560110,Fracture Point,2026-09-04,post_launch_reviews_total,2026-09-10,6,,not_collected,
 3560110,Fracture Point,2026-09-04,post_launch_reviews_total,2026-09-11,7,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-11-26,-7,1023,ok,2026-11-26T09:59:10.680Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-11-27,-6,1009,ok,2026-11-27T10:03:53.674Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-11-28,-5,1000,ok,2026-11-28T09:22:07.668Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,999,ok,2026-11-29T09:19:43.665Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,995,ok,2026-11-30T10:30:02.889Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,979,ok,2026-12-01T18:01:48.306Z
+4004820,FreeStyle Football 2,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,961,ok,2026-12-02T23:18:18.525Z
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-06,3,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-07,4,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-08,5,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-09,6,,not_collected,
+4004820,FreeStyle Football 2,2026-12-03,post_launch_reviews_total,2026-12-10,7,,not_collected,
 4279630,Friendly Steps,2026-09-03,pre_launch_wishlist_rank,2026-08-27,-7,434,ok,2026-08-27T11:57:45.810Z
 4279630,Friendly Steps,2026-09-03,pre_launch_wishlist_rank,2026-08-28,-6,425,ok,2026-08-28T13:19:41.332Z
 4279630,Friendly Steps,2026-09-03,pre_launch_wishlist_rank,2026-08-29,-5,422,ok,2026-08-29T08:16:08.181Z
@@ -7605,7 +7680,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2421750,Gunman Contracts - Stand Alone,2026-09-10,post_launch_reviews_total,2026-09-16,6,,not_collected,
 2421750,Gunman Contracts - Stand Alone,2026-09-10,post_launch_reviews_total,2026-09-17,7,,not_collected,
 3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,150,ok,2026-12-01T18:01:48.306Z
-3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,,not_collected,
+3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,145,ok,2026-12-02T23:18:18.525Z
 3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
 3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
 3734220,Guns of Eschaton,2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
@@ -8279,7 +8354,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4628250,How to Grow Your Sausage,2026-09-14,post_launch_reviews_total,2026-09-19,5,,not_collected,
 4628250,How to Grow Your Sausage,2026-09-14,post_launch_reviews_total,2026-09-20,6,,not_collected,
 4628250,How to Grow Your Sausage,2026-09-14,post_launch_reviews_total,2026-09-21,7,,not_collected,
-5208540,How to Hunt,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,,not_collected,
+5208540,How to Hunt,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,504,ok,2026-12-02T23:18:18.525Z
 5208540,How to Hunt,2026-12-09,pre_launch_wishlist_rank,2026-12-03,-6,,not_collected,
 5208540,How to Hunt,2026-12-09,pre_launch_wishlist_rank,2026-12-04,-5,,not_collected,
 5208540,How to Hunt,2026-12-09,pre_launch_wishlist_rank,2026-12-05,-4,,not_collected,
@@ -8360,7 +8435,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 1752080,HUNGER,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,40,ok,2026-11-29T09:19:43.665Z
 1752080,HUNGER,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,40,ok,2026-11-30T10:30:02.889Z
 1752080,HUNGER,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,36,ok,2026-12-01T18:01:48.306Z
-1752080,HUNGER,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+1752080,HUNGER,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,35,ok,2026-12-02T23:18:18.525Z
 1752080,HUNGER,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 1752080,HUNGER,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 1752080,HUNGER,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -9949,7 +10024,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,686,ok,2026-11-29T09:19:43.665Z
 5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,660,ok,2026-11-30T10:30:02.889Z
 5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,630,ok,2026-12-01T18:01:48.306Z
-5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,598,ok,2026-12-02T23:18:18.525Z
 5427110,Lost Bitcoin,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 5427110,Lost Bitcoin,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 5427110,Lost Bitcoin,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -10786,7 +10861,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4551130,Micronova,2026-07-10,post_launch_reviews_total,2026-07-17,7,,not_collected,
 2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,830,ok,2026-11-30T10:30:02.889Z
 2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,799,ok,2026-12-01T18:01:48.306Z
-2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,765,ok,2026-12-02T23:18:18.525Z
 2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 2547010,Mik,2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -11655,7 +11730,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4986050,Network & Cyber Security Simulator,2026-11-20,post_launch_reviews_total,2026-11-26,6,,not_collected,
 4986050,Network & Cyber Security Simulator,2026-11-20,post_launch_reviews_total,2026-11-27,7,,not_collected,
 2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,182,ok,2026-12-01T18:01:48.306Z
-2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,,not_collected,
+2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,180,ok,2026-12-02T23:18:18.525Z
 2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
 2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
 2988120,Never Be Alone,2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
@@ -12869,6 +12944,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3621200,Pimbolas,2026-07-16,post_launch_reviews_total,2026-07-21,5,,not_collected,
 3621200,Pimbolas,2026-07-16,post_launch_reviews_total,2026-07-22,6,,not_collected,
 3621200,Pimbolas,2026-07-16,post_launch_reviews_total,2026-07-23,7,,not_collected,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-11-27,-7,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-11-28,-6,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_in_captured_wishlist_ranking,
+4071450,Pink Light,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-06,2,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-07,3,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-08,4,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-09,5,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-10,6,,not_collected,
+4071450,Pink Light,2026-12-04,post_launch_reviews_total,2026-12-11,7,,not_collected,
 4775660,PITH,2026-11-06,pre_launch_wishlist_rank,2026-10-30,-7,,not_in_captured_wishlist_ranking,
 4775660,PITH,2026-11-06,pre_launch_wishlist_rank,2026-10-31,-6,,not_in_captured_wishlist_ranking,
 4775660,PITH,2026-11-06,pre_launch_wishlist_rank,2026-11-01,-5,,not_in_captured_wishlist_ranking,
@@ -13139,6 +13229,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3010280,Powerplay,2026-07-29,post_launch_reviews_total,2026-08-03,5,,not_collected,
 3010280,Powerplay,2026-07-29,post_launch_reviews_total,2026-08-04,6,,not_collected,
 3010280,Powerplay,2026-07-29,post_launch_reviews_total,2026-08-05,7,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-11-26,-7,1154,ok,2026-11-26T09:59:10.680Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-11-27,-6,1144,ok,2026-11-27T10:03:53.674Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-11-28,-5,1134,ok,2026-11-28T09:22:07.668Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,1125,ok,2026-11-29T09:19:43.665Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,1112,ok,2026-11-30T10:30:02.889Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,1092,ok,2026-12-01T18:01:48.306Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,1070,ok,2026-12-02T23:18:18.525Z
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-06,3,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-07,4,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-08,5,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-09,6,,not_collected,
+4556380,PowerWash Simulator 2 - Barbie™ Pack,2026-12-03,post_launch_reviews_total,2026-12-10,7,,not_collected,
 4229450,PowerWash Simulator 2 - STAR WARS Pack,2026-07-16,pre_launch_wishlist_rank,2026-07-09,-7,1008,ok,2026-07-09T05:46:21.155Z
 4229450,PowerWash Simulator 2 - STAR WARS Pack,2026-07-16,pre_launch_wishlist_rank,2026-07-10,-6,1000,ok,2026-07-10T05:43:57.377Z
 4229450,PowerWash Simulator 2 - STAR WARS Pack,2026-07-16,pre_launch_wishlist_rank,2026-07-11,-5,992,ok,2026-07-11T04:45:57.358Z
@@ -13229,7 +13334,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3636930,Professional Ship Simulator,2026-09-16,post_launch_reviews_total,2026-09-21,5,,not_collected,
 3636930,Professional Ship Simulator,2026-09-16,post_launch_reviews_total,2026-09-22,6,,not_collected,
 3636930,Professional Ship Simulator,2026-09-16,post_launch_reviews_total,2026-09-23,7,,not_collected,
-3384600,Professor Layton and the New World of Steam,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,,not_collected,
+3384600,Professor Layton and the New World of Steam,2026-12-09,pre_launch_wishlist_rank,2026-12-02,-7,760,ok,2026-12-02T23:18:18.525Z
 3384600,Professor Layton and the New World of Steam,2026-12-09,pre_launch_wishlist_rank,2026-12-03,-6,,not_collected,
 3384600,Professor Layton and the New World of Steam,2026-12-09,pre_launch_wishlist_rank,2026-12-04,-5,,not_collected,
 3384600,Professor Layton and the New World of Steam,2026-12-09,pre_launch_wishlist_rank,2026-12-05,-4,,not_collected,
@@ -13325,7 +13430,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 5152560,Quadrillion Carrots,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,1107,ok,2026-11-29T09:19:43.665Z
 5152560,Quadrillion Carrots,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,1074,ok,2026-11-30T10:30:02.889Z
 5152560,Quadrillion Carrots,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,1031,ok,2026-12-01T18:01:48.306Z
-5152560,Quadrillion Carrots,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+5152560,Quadrillion Carrots,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,987,ok,2026-12-02T23:18:18.525Z
 5152560,Quadrillion Carrots,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 5152560,Quadrillion Carrots,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 5152560,Quadrillion Carrots,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -13550,7 +13655,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4084710,Rayman Legends Retold,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,185,ok,2026-11-29T09:19:43.665Z
 4084710,Rayman Legends Retold,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,179,ok,2026-11-30T10:30:02.889Z
 4084710,Rayman Legends Retold,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,170,ok,2026-12-01T18:01:48.306Z
-4084710,Rayman Legends Retold,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+4084710,Rayman Legends Retold,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,162,ok,2026-12-02T23:18:18.525Z
 4084710,Rayman Legends Retold,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 4084710,Rayman Legends Retold,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 4084710,Rayman Legends Retold,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -14284,7 +14389,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,,not_in_captured_wishlist_ranking,
 5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,,not_in_captured_wishlist_ranking,
 5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,,not_in_captured_wishlist_ranking,
-5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_in_captured_wishlist_ranking,
 5208530,SCP: Contain and Extract,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 5208530,SCP: Contain and Extract,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 5208530,SCP: Contain and Extract,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -14549,6 +14654,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3396920,Settler's Domain,2026-08-21,post_launch_reviews_total,2026-08-26,5,,not_collected,
 3396920,Settler's Domain,2026-08-21,post_launch_reviews_total,2026-08-27,6,,not_collected,
 3396920,Settler's Domain,2026-08-21,post_launch_reviews_total,2026-08-28,7,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-25,-7,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-26,-6,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-27,-5,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-28,-4,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-29,-3,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-11-30,-2,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,pre_launch_wishlist_rank,2026-12-01,-1,,not_in_captured_wishlist_ranking,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-02,0,,not_collected,2026-12-02T23:18:18.525Z
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-03,1,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-04,2,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-05,3,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-06,4,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-07,5,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-08,6,,not_collected,
+4996610,SEVEN DAYS: Strange Locked-Room Life,2026-12-02,post_launch_reviews_total,2026-12-09,7,,not_collected,
 4423580,Shadow Dungeon,2026-08-26,pre_launch_wishlist_rank,2026-08-19,-7,1259,ok,2026-08-19T02:42:36.358Z
 4423580,Shadow Dungeon,2026-08-26,pre_launch_wishlist_rank,2026-08-20,-6,1232,ok,2026-08-20T02:40:42.136Z
 4423580,Shadow Dungeon,2026-08-26,pre_launch_wishlist_rank,2026-08-21,-5,1204,ok,2026-08-21T02:47:33.763Z
@@ -16980,7 +17100,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3804370,The Piper of Dawn,2026-09-22,post_launch_reviews_total,2026-09-28,6,,not_collected,
 3804370,The Piper of Dawn,2026-09-22,post_launch_reviews_total,2026-09-29,7,,not_collected,
 5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,1074,ok,2026-12-01T18:01:48.306Z
-5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,,not_collected,
+5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,1049,ok,2026-12-02T23:18:18.525Z
 5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
 5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
 5478920,The Planet Crafter - Magnetaris,2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
@@ -17039,6 +17159,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4279300,The Red Bells Lament,2026-11-18,post_launch_reviews_total,2026-11-23,5,,not_collected,
 4279300,The Red Bells Lament,2026-11-18,post_launch_reviews_total,2026-11-24,6,,not_collected,
 4279300,The Red Bells Lament,2026-11-18,post_launch_reviews_total,2026-11-25,7,,not_collected,
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,582,ok,2026-11-30T10:30:02.889Z
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,566,ok,2026-12-01T18:01:48.306Z
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,548,ok,2026-12-02T23:18:18.525Z
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
+3419080,The Regreening,2026-12-07,pre_launch_wishlist_rank,2026-12-06,-1,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-07,0,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-08,1,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-09,2,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-10,3,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-11,4,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-12,5,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-13,6,,not_collected,
+3419080,The Regreening,2026-12-07,post_launch_reviews_total,2026-12-14,7,,not_collected,
 2827820,The Relic: First Guardian,2026-07-31,pre_launch_wishlist_rank,2026-07-24,-7,340,ok,2026-07-24T04:51:55.902Z
 2827820,The Relic: First Guardian,2026-07-31,pre_launch_wishlist_rank,2026-07-25,-6,332,ok,2026-07-25T04:47:58.982Z
 2827820,The Relic: First Guardian,2026-07-31,pre_launch_wishlist_rank,2026-07-26,-5,329,ok,2026-07-26T05:02:25.100Z
@@ -17250,7 +17385,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2648900,The World Well: Blood of Caro,2026-08-17,post_launch_reviews_total,2026-08-23,6,,not_collected,
 2648900,The World Well: Blood of Caro,2026-08-17,post_launch_reviews_total,2026-08-24,7,,not_collected,
 5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,1992,ok,2026-12-01T18:01:48.306Z
-5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,,not_collected,
+5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,1924,ok,2026-12-02T23:18:18.525Z
 5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
 5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
 5164050,theHunter: Call of the Wild™ - Texas Hunting Reserve,2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
@@ -17300,7 +17435,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4200960,Thief: The Dark Project Remastered,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,450,ok,2026-11-29T09:19:43.665Z
 4200960,Thief: The Dark Project Remastered,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,440,ok,2026-11-30T10:30:02.889Z
 4200960,Thief: The Dark Project Remastered,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,431,ok,2026-12-01T18:01:48.306Z
-4200960,Thief: The Dark Project Remastered,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+4200960,Thief: The Dark Project Remastered,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,414,ok,2026-12-02T23:18:18.525Z
 4200960,Thief: The Dark Project Remastered,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 4200960,Thief: The Dark Project Remastered,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 4200960,Thief: The Dark Project Remastered,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -17774,6 +17909,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4914830,Toy Shop Tidy Up,2026-08-07,post_launch_reviews_total,2026-08-12,5,,not_collected,
 4914830,Toy Shop Tidy Up,2026-08-07,post_launch_reviews_total,2026-08-13,6,,not_collected,
 4914830,Toy Shop Tidy Up,2026-08-07,post_launch_reviews_total,2026-08-14,7,,not_collected,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-11-27,-7,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-11-28,-6,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_in_captured_wishlist_ranking,
+3193990,Trading Kingdom,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-06,2,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-07,3,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-08,4,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-09,5,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-10,6,,not_collected,
+3193990,Trading Kingdom,2026-12-04,post_launch_reviews_total,2026-12-11,7,,not_collected,
 5028050,Traffic Architect,2026-11-03,pre_launch_wishlist_rank,2026-10-27,-7,,not_in_captured_wishlist_ranking,
 5028050,Traffic Architect,2026-11-03,pre_launch_wishlist_rank,2026-10-28,-6,,not_in_captured_wishlist_ranking,
 5028050,Traffic Architect,2026-11-03,pre_launch_wishlist_rank,2026-10-29,-5,,not_in_captured_wishlist_ranking,
@@ -17896,7 +18046,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3048060,Trivia Murder Party 3,2026-09-17,post_launch_reviews_total,2026-09-24,7,,not_collected,
 4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,383,ok,2026-11-30T10:30:02.889Z
 4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,366,ok,2026-12-01T18:01:48.306Z
-4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,336,ok,2026-12-02T23:18:18.525Z
 4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 4139890,TROLLHEIM: GNOMES,2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -18226,7 +18376,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2938980,Unfriendly Friend,2026-12-02,post_launch_reviews_total,2026-12-09,7,,not_collected,
 5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,399,ok,2026-11-30T10:30:02.889Z
 5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,394,ok,2026-12-01T18:01:48.306Z
-5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,384,ok,2026-12-02T23:18:18.525Z
 5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 5138990,Unharvest,2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -18409,7 +18559,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-11-29,-5,1529,ok,2026-11-29T09:19:43.665Z
 4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-11-30,-4,1408,ok,2026-11-30T10:30:02.889Z
 4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-12-01,-3,1269,ok,2026-12-01T18:01:48.306Z
-4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,,not_collected,
+4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-12-02,-2,1163,ok,2026-12-02T23:18:18.525Z
 4544470,veadotube,2026-12-04,pre_launch_wishlist_rank,2026-12-03,-1,,not_collected,
 4544470,veadotube,2026-12-04,post_launch_reviews_total,2026-12-04,0,,not_collected,
 4544470,veadotube,2026-12-04,post_launch_reviews_total,2026-12-05,1,,not_collected,
@@ -18605,7 +18755,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2686570,Waltz and Jam,2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,857,ok,2026-11-29T09:19:43.665Z
 2686570,Waltz and Jam,2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,842,ok,2026-11-30T10:30:02.889Z
 2686570,Waltz and Jam,2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,818,ok,2026-12-01T18:01:48.306Z
-2686570,Waltz and Jam,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+2686570,Waltz and Jam,2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,803,ok,2026-12-02T23:18:18.525Z
 2686570,Waltz and Jam,2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 2686570,Waltz and Jam,2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 2686570,Waltz and Jam,2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -18706,7 +18856,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 3115160,"Warhammer 40,000: Boltgun 2",2026-10-14,post_launch_reviews_total,2026-10-21,7,,not_collected,
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,1353,ok,2026-11-30T10:30:02.889Z
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,1300,ok,2026-12-01T18:01:48.306Z
-5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,1254,ok,2026-12-02T23:18:18.525Z
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -18721,7 +18871,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 5026140,"Warhammer 40,000: Darktide - Sisters Novitiate Class",2026-12-07,post_launch_reviews_total,2026-12-14,7,,not_collected,
 5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-11-30,-7,1163,ok,2026-11-30T10:30:02.889Z
 5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-01,-6,1131,ok,2026-12-01T18:01:48.306Z
-5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,,not_collected,
+5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-02,-5,1100,ok,2026-12-02T23:18:18.525Z
 5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-03,-4,,not_collected,
 5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-04,-3,,not_collected,
 5026150,"Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",2026-12-07,pre_launch_wishlist_rank,2026-12-05,-2,,not_collected,
@@ -18740,7 +18890,7 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,pre_launch_wishlist_rank,2026-11-29,-4,14,ok,2026-11-29T09:19:43.665Z
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,pre_launch_wishlist_rank,2026-11-30,-3,14,ok,2026-11-30T10:30:02.889Z
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,pre_launch_wishlist_rank,2026-12-01,-2,15,ok,2026-12-01T18:01:48.306Z
-2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,,not_collected,
+2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,pre_launch_wishlist_rank,2026-12-02,-1,16,ok,2026-12-02T23:18:18.525Z
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-03,0,,not_collected,
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-04,1,,not_collected,
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-05,2,,not_collected,
@@ -18749,6 +18899,21 @@ appid,name,release_date,metric,date,day_offset,value,status,captured_at
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-08,5,,not_collected,
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-09,6,,not_collected,
 2272360,"Warhammer 40,000: Dawn of War IV",2026-12-03,post_launch_reviews_total,2026-12-10,7,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-01,-7,1531,ok,2026-12-01T18:01:48.306Z
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-02,-6,1477,ok,2026-12-02T23:18:18.525Z
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-03,-5,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-04,-4,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-05,-3,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-06,-2,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,pre_launch_wishlist_rank,2026-12-07,-1,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-08,0,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-09,1,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-10,2,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-11,3,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-12,4,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-13,5,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-14,6,,not_collected,
+5247570,"Warhammer 40,000: Rogue Trader - Processional of the Damned",2026-12-08,post_launch_reviews_total,2026-12-15,7,,not_collected,
 3669620,Warhammer Survivors,2026-11-10,pre_launch_wishlist_rank,2026-11-03,-7,80,ok,2026-11-03T08:29:23.127Z
 3669620,Warhammer Survivors,2026-11-10,pre_launch_wishlist_rank,2026-11-04,-6,79,ok,2026-11-04T07:56:32.627Z
 3669620,Warhammer Survivors,2026-11-10,pre_launch_wishlist_rank,2026-11-05,-5,79,ok,2026-11-05T08:24:08.362Z
