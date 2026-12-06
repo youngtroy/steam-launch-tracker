@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": 1,
-    "archived_at": "2026-12-05T09:45:30.193Z",
+    "archived_at": "2026-12-06T09:26:45.881Z",
     "tracking_pool_source": "steam_popular_upcoming",
     "wishlist_rank_source": "steam_top_wishlists",
     "window_days_before": 7,
@@ -165,9 +165,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 312,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -2047,9 +2047,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 228,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -7384,6 +7384,131 @@
       ]
     },
     {
+      "appid": 3399660,
+      "name": "Ant Mill Inc",
+      "release_date": "2026-12-18",
+      "release_date_text": "Dec 18, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3399660/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-11",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-18",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-19",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-20",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-21",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-22",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-23",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-24",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-25",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 3832490,
       "name": "Antivirus Survivors 2003 Professional",
       "release_date": "2026-09-28",
@@ -10547,9 +10672,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 180,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -16804,9 +16929,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1730,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -26665,9 +26790,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 142,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -31698,7 +31823,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -41679,9 +41804,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1054,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -43659,7 +43784,7 @@
           "date": "2026-12-06",
           "day_offset": -5,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         },
         {
@@ -44304,9 +44429,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 23,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -46929,9 +47054,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1143,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -52311,9 +52436,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 519,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -61259,6 +61384,131 @@
       ]
     },
     {
+      "appid": 4411580,
+      "name": "Geareo",
+      "release_date": "2026-12-10",
+      "release_date_text": "Dec 10, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/4411580/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-03",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -6,
+          "wishlist_rank": 1115,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -5,
+          "wishlist_rank": 1103,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -4,
+          "wishlist_rank": 984,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-10",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 3010850,
       "name": "Gears of War: E-Day",
       "release_date": "2026-10-06",
@@ -65061,9 +65311,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1202,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -65304,9 +65554,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 129,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -67047,9 +67297,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1272,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -71297,9 +71547,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 428,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -78555,7 +78805,7 @@
           "date": "2026-12-06",
           "day_offset": -2,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         },
         {
@@ -89422,9 +89672,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1113,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -90665,9 +90915,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 271,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -92436,9 +92686,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 648,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -96533,9 +96783,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -5,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1235,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -96936,9 +97186,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 732,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -100054,9 +100304,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 174,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -108033,9 +108283,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -5,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1042,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -113547,9 +113797,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 567,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -113937,7 +114187,7 @@
           "date": "2026-12-06",
           "day_offset": -1,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         }
       ],
@@ -120429,9 +120679,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1966,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -129416,7 +129666,7 @@
           "date": "2026-12-06",
           "day_offset": -4,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         },
         {
@@ -133290,9 +133540,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 222,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -137509,6 +137759,131 @@
       ]
     },
     {
+      "appid": 3867450,
+      "name": "SUPERPANEL",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3867450/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 4773850,
       "name": "Surplus Value Simulator",
       "release_date": "2026-07-07",
@@ -137936,9 +138311,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1838,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -139573,7 +139948,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -140665,9 +141040,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1481,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -146054,9 +146429,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 949,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -146562,7 +146937,7 @@
           "date": "2026-12-06",
           "day_offset": -1,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         }
       ],
@@ -148422,9 +148797,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1208,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -148554,9 +148929,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1716,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -154186,9 +154561,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 281,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -156936,9 +157311,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 347,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -160936,9 +161311,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1115,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -161061,9 +161436,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 969,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         }
       ],
       "post_launch_review_counts": [
@@ -161304,9 +161679,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1245,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -164165,9 +164540,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -4,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1369,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
@@ -164422,9 +164797,9 @@
         {
           "date": "2026-12-06",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 478,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
         },
         {
           "date": "2026-12-07",
