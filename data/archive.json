@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema": 1,
-    "archived_at": "2026-12-07T10:30:09.502Z",
+    "archived_at": "2026-12-08T12:21:28.106Z",
     "tracking_pool_source": "steam_popular_upcoming",
     "wishlist_rank_source": "steam_top_wishlists",
     "window_days_before": 7,
@@ -179,9 +179,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 309,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -2061,9 +2061,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 212,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -2269,9 +2269,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -7,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 866,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -4179,9 +4179,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 978,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -5573,7 +5573,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -10936,9 +10936,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 153,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -18884,6 +18884,131 @@
       ]
     },
     {
+      "appid": 5545430,
+      "name": "Borderfall",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5545430/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 4853710,
       "name": "Borrow or Rob",
       "release_date": "2026-07-09",
@@ -23634,6 +23759,131 @@
       ]
     },
     {
+      "appid": 5076320,
+      "name": "Carpet Daddy",
+      "release_date": "2026-12-11",
+      "release_date_text": "Dec 11, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5076320/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-04",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-11",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-18",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 4776500,
       "name": "Carry On Together",
       "release_date": "2026-11-27",
@@ -25125,6 +25375,131 @@
         },
         {
           "date": "2026-07-27",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 5249200,
+      "name": "Caves of Qud: Diaspora",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5249200/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": 1826,
+          "status": "ok",
+          "captured_at": "2026-12-02T23:18:18.525Z"
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": 1779,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": 1732,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": 1700,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": 1642,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": 1566,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -27054,9 +27429,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 131,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -34009,6 +34384,131 @@
       ]
     },
     {
+      "appid": 5458740,
+      "name": "DataCenter Tycoon",
+      "release_date": "2026-12-10",
+      "release_date_text": "Dec 10, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5458740/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-03",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-10",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 2991650,
       "name": "DAWN AEROWAR",
       "release_date": "2026-11-10",
@@ -36894,9 +37394,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -7,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 57,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -42073,7 +42573,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -43000,6 +43500,131 @@
         },
         {
           "date": "2026-10-01",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 3168560,
+      "name": "Dragon's Brew",
+      "release_date": "2026-12-10",
+      "release_date_text": "Dec 10, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3168560/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-03",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -6,
+          "wishlist_rank": 978,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -5,
+          "wishlist_rank": 965,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -4,
+          "wishlist_rank": 950,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -3,
+          "wishlist_rank": 936,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -2,
+          "wishlist_rank": 911,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-10",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -44047,9 +44672,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1647,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -47323,7 +47948,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -47750,6 +48375,131 @@
         },
         {
           "date": "2026-08-07",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 1635500,
+      "name": "Elements Destiny",
+      "release_date": "2026-12-08",
+      "release_date_text": "Dec 8, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/1635500/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-01",
+          "day_offset": -7,
+          "wishlist_rank": 1841,
+          "status": "ok",
+          "captured_at": "2026-12-01T18:01:48.306Z"
+        },
+        {
+          "date": "2026-12-02",
+          "day_offset": -6,
+          "wishlist_rank": 1787,
+          "status": "ok",
+          "captured_at": "2026-12-02T23:18:18.525Z"
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -4,
+          "wishlist_rank": 1734,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -3,
+          "wishlist_rank": 1694,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -2,
+          "wishlist_rank": 1665,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -1,
+          "wishlist_rank": 1593,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-08",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -58311,9 +59061,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1636,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -60509,6 +61259,131 @@
       ]
     },
     {
+      "appid": 5489350,
+      "name": "Galaxy Unwritten",
+      "release_date": "2026-12-18",
+      "release_date_text": "Dec 18, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5489350/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-11",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-18",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-19",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-20",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-21",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-22",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-23",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-24",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-25",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 3065940,
       "name": "Gallipoli",
       "release_date": "2026-08-20",
@@ -61804,9 +62679,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 878,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -67686,9 +68561,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1149,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -69750,6 +70625,131 @@
         },
         {
           "date": "2026-12-07",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 5415420,
+      "name": "HITLER BACKROOMS",
+      "release_date": "2026-12-11",
+      "release_date_text": "Dec 11, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5415420/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-04",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-11",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-18",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -71936,9 +72936,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 371,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -79500,6 +80500,131 @@
         },
         {
           "date": "2026-11-22",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 4234750,
+      "name": "Kaiju Princess: Super Survivor Showdown",
+      "release_date": "2026-12-16",
+      "release_date_text": "Dec 16, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/4234750/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-09",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-16",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-18",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-19",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-20",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-21",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-22",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-23",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -90061,9 +91186,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 961,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -91304,9 +92429,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 248,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -97172,9 +98297,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1049,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -101625,6 +102750,131 @@
         },
         {
           "date": "2026-08-24",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 3418870,
+      "name": "Ninja Baseball League-Man: Bases Loaded",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3418870/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": 1865,
+          "status": "ok",
+          "captured_at": "2026-12-02T23:18:18.525Z"
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": 1813,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": 1757,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": 1708,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": 1638,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": 1563,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -108672,9 +109922,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -3,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 697,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -114186,9 +115436,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 449,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -114375,6 +115625,131 @@
         },
         {
           "date": "2026-08-26",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 5172630,
+      "name": "PROJECT SENA",
+      "release_date": "2026-12-11",
+      "release_date_text": "Dec 11, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5172630/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-04",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -4,
+          "wishlist_rank": 1880,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -3,
+          "wishlist_rank": 1747,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-11",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-18",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -121073,7 +122448,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -122250,6 +123625,131 @@
         },
         {
           "date": "2026-07-28",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 3216520,
+      "name": "Sandcastle",
+      "release_date": "2026-12-15",
+      "release_date_text": "Dec 15, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3216520/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-08",
+          "day_offset": -7,
+          "wishlist_rank": 193,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-15",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-17",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-18",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-19",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-20",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-21",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-22",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -124680,7 +126180,7 @@
           "date": "2026-12-08",
           "day_offset": -2,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         },
         {
@@ -130180,7 +131680,7 @@
           "date": "2026-12-08",
           "day_offset": -2,
           "wishlist_rank": null,
-          "status": "not_collected",
+          "status": "not_in_captured_wishlist_ranking",
           "captured_at": null
         },
         {
@@ -130625,6 +132125,131 @@
         },
         {
           "date": "2026-07-31",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 3971340,
+      "name": "Something is Wrong with the Library",
+      "release_date": "2026-12-08",
+      "release_date_text": "Dec 8, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/3971340/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-01",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-02",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-08",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        },
+        {
+          "date": "2026-12-09",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -134054,9 +135679,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 210,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -134151,9 +135776,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -6,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 767,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -137509,6 +139134,131 @@
       ]
     },
     {
+      "appid": 4839490,
+      "name": "Sugar Lies",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/4839490/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": null,
+          "status": "not_in_captured_wishlist_ranking",
+          "captured_at": null
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
       "appid": 3606380,
       "name": "Summer Days in the Joyful Countryside",
       "release_date": "2026-07-10",
@@ -138311,9 +140061,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1924,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -141554,9 +143304,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1372,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -146948,7 +148698,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -149311,9 +151061,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1068,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
@@ -162323,7 +164073,7 @@
           "reviews_total": null,
           "reviews_positive": null,
           "reviews_negative": null,
-          "captured_at": null
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -163125,6 +164875,131 @@
         },
         {
           "date": "2026-10-30",
+          "day_offset": 7,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        }
+      ]
+    },
+    {
+      "appid": 5473430,
+      "name": "Wartales - Expansion: Knights of Fardensa",
+      "release_date": "2026-12-09",
+      "release_date_text": "Dec 9, 2026",
+      "detected_release_at": null,
+      "store_url": "https://store.steampowered.com/app/5473430/",
+      "pre_launch_wishlist_ranks": [
+        {
+          "date": "2026-12-02",
+          "day_offset": -7,
+          "wishlist_rank": 1902,
+          "status": "ok",
+          "captured_at": "2026-12-02T23:18:18.525Z"
+        },
+        {
+          "date": "2026-12-03",
+          "day_offset": -6,
+          "wishlist_rank": null,
+          "status": "not_collected",
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-04",
+          "day_offset": -5,
+          "wishlist_rank": 1861,
+          "status": "ok",
+          "captured_at": "2026-12-04T02:29:48.751Z"
+        },
+        {
+          "date": "2026-12-05",
+          "day_offset": -4,
+          "wishlist_rank": 1813,
+          "status": "ok",
+          "captured_at": "2026-12-05T09:43:14.743Z"
+        },
+        {
+          "date": "2026-12-06",
+          "day_offset": -3,
+          "wishlist_rank": 1781,
+          "status": "ok",
+          "captured_at": "2026-12-06T09:24:31.379Z"
+        },
+        {
+          "date": "2026-12-07",
+          "day_offset": -2,
+          "wishlist_rank": 1722,
+          "status": "ok",
+          "captured_at": "2026-12-07T10:28:01.820Z"
+        },
+        {
+          "date": "2026-12-08",
+          "day_offset": -1,
+          "wishlist_rank": 1680,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
+        }
+      ],
+      "post_launch_review_counts": [
+        {
+          "date": "2026-12-09",
+          "day_offset": 0,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-10",
+          "day_offset": 1,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-11",
+          "day_offset": 2,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-12",
+          "day_offset": 3,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-13",
+          "day_offset": 4,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-14",
+          "day_offset": 5,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-15",
+          "day_offset": 6,
+          "reviews_total": null,
+          "reviews_positive": null,
+          "reviews_negative": null,
+          "captured_at": null
+        },
+        {
+          "date": "2026-12-16",
           "day_offset": 7,
           "reviews_total": null,
           "reviews_positive": null,
@@ -165179,9 +167054,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -2,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 1258,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         },
         {
           "date": "2026-12-09",
@@ -165436,9 +167311,9 @@
         {
           "date": "2026-12-08",
           "day_offset": -1,
-          "wishlist_rank": null,
-          "status": "not_collected",
-          "captured_at": null
+          "wishlist_rank": 446,
+          "status": "ok",
+          "captured_at": "2026-12-08T12:19:11.407Z"
         }
       ],
       "post_launch_review_counts": [
