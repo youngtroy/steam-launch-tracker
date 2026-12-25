@@ -1,6 +1,6 @@
 # Steam Launch Tracker Report
 
-Generated at: 2026-12-24T07:51:16.674Z
+Generated at: 2026-12-25T08:02:42.347Z
 
 This report tracks games from Steam Popular Upcoming. Wishlist rank values are matched from Steam Top Wishlists by appid; Steam does not expose public wishlist counts.
 
@@ -14,7 +14,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 - Tracking pool: `steam_popular_upcoming`
 - Wishlist rank source: `steam_top_wishlists`
-- Apps archived: 1585
+- Apps archived: 1613
 - Window: T-7 to T+7
 
 ## Compact Table
@@ -29,6 +29,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [20 More, Somehow Even Smaller, Mazes](https://store.steampowered.com/app/4428890/) | 2026-09-17 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [4:AM](https://store.steampowered.com/app/2537270/) | 2026-12-10 | - | 1558 | 1524 | 1510 | 1466 | 1433 | 1388 | - | - | - | - | - | - | - | - |
 | [50 Trillion Grains Of Sand](https://store.steampowered.com/app/5589520/) | 2026-12-16 | 1636 | 1533 | 1466 | 1395 | 1274 | 1147 | 993 | - | - | - | - | - | - | - | - |
+| [60 Days Adrift](https://store.steampowered.com/app/5461100/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [99Day Survival Guide](https://store.steampowered.com/app/3850230/) | 2026-11-10 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [a Dogs Dream](https://store.steampowered.com/app/4159350/) | 2026-11-05 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [A Game About Chopping Trees](https://store.steampowered.com/app/4512570/) | 2026-07-15 | 1639 | 1627 | 1580 | 1491 | 1394 | 1221 | 1093 | 0 | - | - | - | - | - | - | - |
@@ -67,6 +68,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Alice's Gaze](https://store.steampowered.com/app/4529120/) | 2026-08-28 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Alien Apocalypse](https://store.steampowered.com/app/3635510/) | 2026-08-21 | 1995 | 1926 | 1863 | 1725 | 1627 | 1558 | 1488 | 0 | - | - | - | - | - | - | - |
 | [Aliens: Fireteam Elite 2](https://store.steampowered.com/app/3448650/) | 2026-08-25 | 254 | 245 | 231 | 223 | 217 | 208 | 186 | 0 | - | - | - | - | - | - | - |
+| [ALL PASSENGERS BUCKLE UP](https://store.steampowered.com/app/5604610/) | 2027-01-12 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Allogloom](https://store.steampowered.com/app/2644100/) | 2026-10-13 | 1945 | 1928 | 1919 | 1872 | 1844 | 1817 | 1745 | 0 | - | - | - | - | - | - | - |
 | [Allumeria](https://store.steampowered.com/app/3516590/) | 2026-08-28 | 1020 | 1016 | 1009 | 1002 | 987 | 972 | 956 | 0 | - | - | - | - | - | - | - |
 | [ALTEREDBLOOD+ \[AB+\]](https://store.steampowered.com/app/4318080/) | 2026-11-04 | 1361 | 1318 | 1273 | 1235 | 1186 | 1139 | 1089 | - | - | - | - | - | - | - | - |
@@ -107,9 +109,10 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Arctic Shift: Fuel Station](https://store.steampowered.com/app/4371450/) | 2026-07-24 | - | - | - | - | 1947 | 1857 | 1750 | 0 | - | - | - | - | - | - | - |
 | [Arkheron](https://store.steampowered.com/app/3333850/) | 2026-11-27 | 169 | 168 | 167 | 167 | 164 | 164 | 164 | - | - | - | - | - | - | - | - |
 | [Arknights: Endfield](https://store.steampowered.com/app/4732690/) | 2026-10-14 | 391 | 377 | 358 | 338 | 330 | 315 | 302 | 0 | - | - | - | - | - | - | - |
-| [ARMORED CORE PRISONER'S VIGIL](https://store.steampowered.com/app/4413800/) | 2027-01-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [ARMORED CORE PRISONER'S VIGIL](https://store.steampowered.com/app/4413800/) | 2027-01-01 | 83 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [ArmorSim](https://store.steampowered.com/app/5159810/) | 2026-09-16 | - | - | - | - | - | - | 1818 | 0 | - | - | - | - | - | - | - |
 | [Arsica: Echoes of Ars](https://store.steampowered.com/app/4874010/) | 2026-07-06 | - | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - |
+| [ART NOIRE: Valentine](https://store.steampowered.com/app/5794040/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Arteria](https://store.steampowered.com/app/5373210/) | 2026-11-13 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Artesnaut](https://store.steampowered.com/app/4485620/) | 2026-07-12 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Ascend to ZERO](https://store.steampowered.com/app/2697940/) | 2026-07-13 | 654 | 649 | 649 | 647 | 631 | 610 | 585 | 0 | - | - | - | - | - | - | - |
@@ -164,6 +167,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Beyond the Curtains](https://store.steampowered.com/app/2648940/) | 2026-12-11 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Beyond These Stars](https://store.steampowered.com/app/2295060/) | 2026-10-16 | 205 | 203 | 199 | 193 | 189 | 182 | 177 | 0 | - | - | - | - | - | - | - |
 | [Beyond Yardwork Simulator Prologue](https://store.steampowered.com/app/5018390/) | 2026-09-09 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
+| [Biathlon Manager 2027](https://store.steampowered.com/app/5590960/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Bifröst: Prelude to the Storm](https://store.steampowered.com/app/3893230/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Big Dig](https://store.steampowered.com/app/4304900/) | 2026-10-19 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Big Walk](https://store.steampowered.com/app/1478500/) | 2026-08-04 | 46 | 45 | 43 | 43 | 42 | 40 | 39 | 0 | - | - | - | - | - | - | - |
@@ -235,6 +239,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Car Park Capital](https://store.steampowered.com/app/3031880/) | 2026-10-09 | 413 | 411 | 410 | 407 | 405 | 400 | 396 | 0 | - | - | - | - | - | - | - |
 | [Car Rental Simulator: Prologue - Early Days](https://store.steampowered.com/app/4014180/) | 2026-12-17 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Car Wash Simulator](https://store.steampowered.com/app/992840/) | 2026-08-10 | 1314 | 1284 | 1256 | 1237 | 1198 | 1162 | 1130 | 0 | - | - | - | - | - | - | - |
+| [Cargo Days](https://store.steampowered.com/app/5811170/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Carnival Hunt](https://store.steampowered.com/app/1181550/) | 2026-07-23 | 157 | 155 | 151 | 149 | 148 | 146 | 144 | 0 | - | - | - | - | - | - | - |
 | [Carpet Cleaning Master](https://store.steampowered.com/app/3902040/) | 2026-07-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Carpet Cleaning Simulator](https://store.steampowered.com/app/4634560/) | 2026-07-12 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -255,6 +260,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Catch Meow If You Can](https://store.steampowered.com/app/4306070/) | 2026-10-29 | 1744 | 1711 | 1678 | 1651 | 1625 | 1580 | 1551 | - | - | - | - | - | - | - | - |
 | [Catgirl Fantasy: Oath of the Night Sky](https://store.steampowered.com/app/5444680/) | 2026-12-24 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Catto Pew Pew!](https://store.steampowered.com/app/3665520/) | 2026-07-20 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
+| [Cave Crawler: Volume 2](https://store.steampowered.com/app/3754310/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Caves of Qud: Diaspora](https://store.steampowered.com/app/5249200/) | 2026-12-09 | 1826 | - | 1779 | 1732 | 1700 | 1642 | 1566 | - | - | - | - | - | - | - | - |
 | [Celestial Return](https://store.steampowered.com/app/2704090/) | 2026-07-14 | 1892 | 1889 | 1882 | 1854 | 1780 | 1713 | 1606 | 0 | - | - | - | - | - | - | - |
 | [Cellar Keeper](https://store.steampowered.com/app/4935510/) | 2026-08-06 | 1685 | 1568 | 1467 | 1364 | 1241 | 1133 | 1025 | 0 | - | - | - | - | - | - | - |
@@ -306,6 +312,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Could You Be a Gal Master?](https://store.steampowered.com/app/4513880/) | 2026-08-07 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [County of Fortune](https://store.steampowered.com/app/3204330/) | 2026-11-05 | 252 | 249 | 246 | 244 | 236 | 228 | 222 | - | - | - | - | - | - | - | - |
 | [Cozy Builder](https://store.steampowered.com/app/4059000/) | 2026-10-14 | 1436 | 1429 | 1390 | 1360 | 1321 | 1262 | 1209 | 0 | - | - | - | - | - | - | - |
+| [Cozy Diamond Painting](https://store.steampowered.com/app/5673660/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Cozy Game Restoration](https://store.steampowered.com/app/3581230/) | 2026-11-04 | 126 | 122 | 119 | 116 | 116 | 112 | 107 | - | - | - | - | - | - | - | - |
 | [Cozy Grove: Camp Spirit](https://store.steampowered.com/app/2021960/) | 2026-07-15 | 1408 | 1398 | 1374 | 1341 | 1312 | 1268 | 1237 | 0 | - | - | - | - | - | - | - |
 | [CRACK](https://store.steampowered.com/app/4312190/) | 2026-10-26 | 533 | 518 | 509 | 499 | 486 | 467 | 445 | - | - | - | - | - | - | - | - |
@@ -317,6 +324,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Crimson Desert Enhanced: Charting the Unknown](https://store.steampowered.com/app/5001840/) | 2026-10-29 | 577 | 562 | 554 | 552 | 557 | 556 | 551 | - | - | - | - | - | - | - | - |
 | [Crimson Moon](https://store.steampowered.com/app/4317690/) | 2026-09-01 | 144 | 143 | 127 | 116 | 114 | 104 | 91 | 0 | - | - | - | - | - | - | - |
 | [Cronos: Lazarus](https://store.steampowered.com/app/4768180/) | 2026-12-03 | 1218 | 1199 | 1185 | 1171 | 1153 | 1133 | 1083 | - | - | - | - | - | - | - | - |
+| [Crown & Claw](https://store.steampowered.com/app/5525960/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Crown Siege](https://store.steampowered.com/app/4310440/) | 2026-09-18 | 1599 | 1575 | 1555 | 1499 | 1448 | 1394 | 1348 | 0 | - | - | - | - | - | - | - |
 | [Crownhold](https://store.steampowered.com/app/4579940/) | 2026-08-16 | - | 1902 | 1803 | 1722 | 1668 | 1594 | 1520 | 0 | - | - | - | - | - | - | - |
 | [Crusader Kings III: Silk & Silver](https://store.steampowered.com/app/4232910/) | 2026-11-17 | 1996 | 1954 | 1921 | 1887 | 1850 | 1813 | 1753 | - | - | - | - | - | - | - | - |
@@ -379,6 +387,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Devices Tycoon](https://store.steampowered.com/app/2085660/) | 2026-10-16 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Dewdrop Dynasty](https://store.steampowered.com/app/1444080/) | 2026-07-21 | 1575 | 1554 | 1534 | 1492 | 1469 | 1448 | 1392 | 0 | - | - | - | - | - | - | - |
 | [Dice Hoarder](https://store.steampowered.com/app/3687090/) | 2026-11-13 | 349 | 344 | 336 | 321 | 315 | 301 | 294 | - | - | - | - | - | - | - | - |
+| [DiceTop: Virtual Tabletop Dice Roller](https://store.steampowered.com/app/5774740/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Did You See That?](https://store.steampowered.com/app/4830110/) | 2026-12-16 | 765 | 744 | 738 | 714 | 686 | 654 | 613 | - | - | - | - | - | - | - | - |
 | [Dig, Dig, Die](https://store.steampowered.com/app/4074010/) | 2026-08-06 | 683 | 670 | 655 | 629 | 598 | 559 | 523 | 0 | - | - | - | - | - | - | - |
 | [Dimenshot](https://store.steampowered.com/app/3897080/) | 2026-10-16 | - | - | - | 1938 | 1885 | 1833 | 1770 | 0 | - | - | - | - | - | - | - |
@@ -516,6 +525,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Figure Drawing Garden](https://store.steampowered.com/app/2594620/) | 2026-12-01 | 1450 | 1411 | 1368 | 1324 | 1288 | 1238 | 1152 | - | - | - | - | - | - | - | - |
 | [Figure Me Out](https://store.steampowered.com/app/5313470/) | 2026-11-02 | 1248 | 1214 | 1185 | 1148 | 1114 | 1091 | 1065 | - | - | - | - | - | - | - | - |
 | [Fih🥀🥀](https://store.steampowered.com/app/5303380/) | 2026-12-13 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Filthy Rich: Click Click Clean!](https://store.steampowered.com/app/5609820/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [FINAL FANTASY RESONANCE](https://store.steampowered.com/app/3259780/) | 2026-10-22 | 51 | 51 | 50 | 49 | 48 | 47 | 46 | 0 | - | - | - | - | - | - | - |
 | [Final Legal Move](https://store.steampowered.com/app/4709940/) | 2026-07-02 | - | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - |
 | [Finals Week ✍🏻](https://store.steampowered.com/app/4715160/) | 2026-10-29 | 787 | 768 | 757 | 741 | 704 | 679 | 638 | - | - | - | - | - | - | - | - |
@@ -743,7 +753,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Jibbers](https://store.steampowered.com/app/4314170/) | 2026-12-01 | 1701 | 1663 | 1615 | 1576 | 1536 | 1508 | 1442 | - | - | - | - | - | - | - | - |
 | [JOHN GLEEP](https://store.steampowered.com/app/4739500/) | 2026-11-11 | 1567 | 1536 | 1500 | 1480 | 1463 | 1401 | 1336 | - | - | - | - | - | - | - | - |
 | [Journey to Echo](https://store.steampowered.com/app/4895560/) | 2026-09-10 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
-| [Judas](https://store.steampowered.com/app/388860/) | 2027-01-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Judas](https://store.steampowered.com/app/388860/) | 2027-01-01 | 52 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Jurassic Architect](https://store.steampowered.com/app/1737370/) | 2026-11-24 | - | - | - | - | - | - | 1882 | - | - | - | - | - | - | - | - |
 | [Jurassic World Evolution 3: Crocodilia Coast](https://store.steampowered.com/app/4553980/) | 2026-08-11 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Jurassic World Evolution 3: Prehistoric East](https://store.steampowered.com/app/5125950/) | 2026-09-29 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -761,6 +771,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Kill The Shadow](https://store.steampowered.com/app/2660230/) | 2026-08-04 | 673 | 661 | 643 | 630 | 619 | 601 | 573 | 0 | - | - | - | - | - | - | - |
 | [KILLDOZER SIMULATOR](https://store.steampowered.com/app/2849750/) | 2026-12-01 | 1555 | 1514 | 1460 | 1407 | 1367 | 1304 | 1204 | - | - | - | - | - | - | - | - |
 | [Kingdom Inc.](https://store.steampowered.com/app/4538080/) | 2026-10-29 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Kingdom Puzzles](https://store.steampowered.com/app/5303230/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Kingdom Rush 6: Genesis TD](https://store.steampowered.com/app/4259190/) | 2026-09-24 | 297 | 293 | 293 | 294 | 289 | 280 | 273 | 0 | - | - | - | - | - | - | - |
 | [Kingdom Two Crowns: Pharaoh Lands](https://store.steampowered.com/app/4742120/) | 2026-12-01 | 1358 | 1339 | 1311 | 1280 | 1260 | 1241 | 1211 | - | - | - | - | - | - | - | - |
 | [Kinny and the Cosmic Cauldron](https://store.steampowered.com/app/3330210/) | 2026-07-27 | 1677 | 1650 | 1617 | 1586 | 1564 | 1540 | 1488 | 0 | - | - | - | - | - | - | - |
@@ -777,12 +788,14 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Lacey's Flash Games](https://store.steampowered.com/app/3459340/) | 2026-10-27 | 733 | 706 | 676 | 645 | 626 | 598 | 558 | - | - | - | - | - | - | - | - |
 | [Lady Death Demonicron](https://store.steampowered.com/app/2954890/) | 2026-08-31 | 1547 | 1517 | 1491 | 1461 | 1446 | 1423 | 1390 | - | - | - | - | - | - | - | - |
 | [Laid-Back Camp All -in -one!! Chill Time](https://store.steampowered.com/app/5063150/) | 2026-10-21 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
+| [Lamplighters](https://store.steampowered.com/app/5769770/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [LarsGadiel](https://store.steampowered.com/app/4341810/) | 2026-07-17 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Last Bake](https://store.steampowered.com/app/4909330/) | 2026-11-20 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Last Breath](https://store.steampowered.com/app/3873040/) | 2026-07-07 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Last Breath 最后的气息](https://store.steampowered.com/app/4298500/) | 2026-08-28 | - | - | - | - | 1928 | 1830 | 1714 | - | - | - | - | - | - | - | - |
 | [Last Call Market](https://store.steampowered.com/app/5515960/) | 2026-12-15 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Last Pirates: Die Together](https://store.steampowered.com/app/4317790/) | 2026-08-18 | 517 | 507 | 496 | 473 | 455 | 439 | 391 | 0 | - | - | - | - | - | - | - |
+| [Lawless Streets](https://store.steampowered.com/app/3875930/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Lawn Mowing Simulator 2](https://store.steampowered.com/app/3831210/) | 2026-09-23 | 1714 | 1685 | 1660 | 1634 | 1606 | 1564 | 1504 | 0 | - | - | - | - | - | - | - |
 | [Lazy Witch's Factory](https://store.steampowered.com/app/3971650/) | 2026-08-20 | 1581 | 1555 | 1535 | 1521 | 1483 | 1449 | 1419 | 0 | 0 | - | - | - | - | - | - |
 | [Le Mans Ultimate - US Track Pass](https://store.steampowered.com/app/4906890/) | 2026-07-28 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -796,6 +809,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Let's Tidy Up! : Treasure](https://store.steampowered.com/app/5023770/) | 2026-10-02 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Leviathan: Rhino](https://store.steampowered.com/app/4784510/) | 2026-11-06 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Lich Lords](https://store.steampowered.com/app/3555440/) | 2026-12-18 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [LIEDOKU](https://store.steampowered.com/app/5737360/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Lighthouse of Madness](https://store.steampowered.com/app/1564060/) | 2026-10-21 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [lily's world XD](https://store.steampowered.com/app/3195580/) | 2026-09-17 | 442 | 429 | 425 | 418 | 401 | 384 | 369 | 0 | - | - | - | - | - | - | - |
 | [Liminal Shroud](https://store.steampowered.com/app/3336620/) | 2026-09-03 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -806,10 +820,11 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Link Loop](https://store.steampowered.com/app/5375410/) | 2026-11-17 | - | 1941 | 1881 | 1827 | 1788 | 1732 | 1660 | - | - | - | - | - | - | - | - |
 | [Liquidation](https://store.steampowered.com/app/896250/) | 2026-08-04 | 1490 | 1441 | 1393 | 1356 | 1317 | 1271 | 1188 | 0 | - | - | - | - | - | - | - |
 | [Little Hamster: Find and Organize](https://store.steampowered.com/app/5199350/) | 2026-12-17 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Little Lodger](https://store.steampowered.com/app/5836440/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Little Re-collector](https://store.steampowered.com/app/3888480/) | 2026-12-23 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Littlelands](https://store.steampowered.com/app/2083660/) | 2026-11-16 | 787 | 777 | 762 | 759 | 750 | 743 | 736 | - | - | - | - | - | - | - | - |
 | [Loftia](https://store.steampowered.com/app/2320980/) | 2026-11-03 | 136 | 136 | 134 | 132 | 132 | 129 | 126 | - | - | - | - | - | - | - | - |
-| [Lone City](https://store.steampowered.com/app/3764180/) | 2026-12-31 | 1104 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Lone City](https://store.steampowered.com/app/3764180/) | 2026-12-31 | 1104 | 1066 | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Loop Dungeon - Incremental](https://store.steampowered.com/app/4621970/) | 2026-10-19 | - | - | - | - | 1992 | 1811 | 1605 | 0 | - | - | - | - | - | - | - |
 | [LOOPR](https://store.steampowered.com/app/3987140/) | 2026-12-24 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [LOOT MULE](https://store.steampowered.com/app/5577780/) | 2026-12-22 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -907,7 +922,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [MONOMOON](https://store.steampowered.com/app/3285880/) | 2026-11-11 | 1083 | 1065 | 1043 | 1030 | 1017 | 980 | 934 | - | - | - | - | - | - | - | - |
 | [Monster Alchemy](https://store.steampowered.com/app/4013510/) | 2026-09-10 | - | - | - | - | 1960 | 1881 | 1806 | 0 | - | - | - | - | - | - | - |
 | [Monster Girls Survival & Craft 2040](https://store.steampowered.com/app/5110520/) | 2026-11-15 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| [Monster Hunter Wilds: Ascendance](https://store.steampowered.com/app/4829700/) | 2027-01-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Monster Hunter Wilds: Ascendance](https://store.steampowered.com/app/4829700/) | 2027-01-01 | 32 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Monster Train 2: The Punished](https://store.steampowered.com/app/4739980/) | 2026-11-10 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Moo Who?](https://store.steampowered.com/app/4948000/) | 2026-08-21 | 789 | 749 | 693 | 643 | 595 | 554 | 519 | 0 | - | - | - | - | - | - | - |
 | [Moomin: Midsummer Madness](https://store.steampowered.com/app/4463520/) | 2026-11-12 | 1261 | 1234 | 1208 | 1178 | 1132 | 1091 | 1056 | - | - | - | - | - | - | - | - |
@@ -925,8 +940,10 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Mourning Tide](https://store.steampowered.com/app/2799050/) | 2026-12-11 | 1359 | 1293 | 1235 | 1124 | 1049 | 983 | 900 | - | - | - | - | - | - | - | - |
 | [Mr. Prepper - Mountaineer DLC](https://store.steampowered.com/app/3864280/) | 2026-10-17 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Muchi Muchi Pork! & PinkSweets Boosted](https://store.steampowered.com/app/4229200/) | 2026-10-01 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
+| [Mulle Meck bygger bilar](https://store.steampowered.com/app/5633780/) | 2026-12-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Muri: Wildwoods](https://store.steampowered.com/app/3284200/) | 2026-12-07 | 850 | 829 | 814 | - | 773 | 758 | 732 | - | - | - | - | - | - | - | - |
 | [Museologist: Tidy Up the Museum!](https://store.steampowered.com/app/4964580/) | 2026-09-25 | 1854 | 1801 | 1737 | 1645 | 1574 | 1499 | 1433 | 0 | - | - | - | - | - | - | - |
+| [Museum Curator](https://store.steampowered.com/app/5790540/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [MUV-LUV GIRLS GARDEN Mellow Days](https://store.steampowered.com/app/5005700/) | 2026-11-18 | 1838 | 1786 | 1732 | 1693 | 1585 | 1466 | 1364 | - | - | - | - | - | - | - | - |
 | [MXGP 26 - The Official Game](https://store.steampowered.com/app/3634190/) | 2026-10-01 | - | - | - | - | - | - | 1791 | 0 | - | - | - | - | - | - | - |
 | [My Adorable Ghost Story](https://store.steampowered.com/app/4083180/) | 2026-08-27 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -983,6 +1000,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Not Quite Dead: Open World Survival](https://store.steampowered.com/app/4609770/) | 2026-09-01 | - | - | - | - | 1968 | 1833 | 1606 | 0 | - | - | - | - | - | - | - |
 | [Nothing To Declare](https://store.steampowered.com/app/3894850/) | 2026-07-25 | 1121 | 1097 | 1071 | 1035 | 1014 | 987 | 959 | 0 | - | - | - | - | - | - | - |
 | [NTE: Neverness to Everness](https://store.steampowered.com/app/4508340/) | 2026-07-07 | - | - | - | - | - | - | 341 | 0 | - | - | - | - | - | - | - |
+| [NULL](https://store.steampowered.com/app/4380220/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Obey Me! Sinner's Choice: Lucifer](https://store.steampowered.com/app/4444800/) | 2026-11-16 | 1768 | 1754 | 1713 | 1633 | 1575 | 1510 | 1431 | - | - | - | - | - | - | - | - |
 | [Obey the Rules: Forest](https://store.steampowered.com/app/4571030/) | 2026-07-06 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Oboro no Ichi](https://store.steampowered.com/app/4559930/) | 2026-11-09 | 1008 | 953 | 913 | 874 | 839 | 811 | 763 | - | - | - | - | - | - | - | - |
@@ -1009,6 +1027,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Ore Factory Squad ⛏️](https://store.steampowered.com/app/4210580/) | 2026-07-16 | 1143 | 962 | 875 | 800 | 735 | 692 | 655 | 0 | - | - | - | - | - | - | - |
 | [ORION](https://store.steampowered.com/app/4914960/) | 2026-12-21 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Orion Blue](https://store.steampowered.com/app/4264000/) | 2026-11-29 | 880 | 838 | 807 | 775 | 740 | 708 | 664 | - | - | - | - | - | - | - | - |
+| [Osoroku](https://store.steampowered.com/app/4752680/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Osta](https://store.steampowered.com/app/3997240/) | 2026-07-29 | - | - | - | - | 1948 | 1769 | 1650 | 0 | - | - | - | - | - | - | - |
 | [Otterly Lost](https://store.steampowered.com/app/3861710/) | 2026-09-23 | 564 | 549 | 529 | 512 | 490 | 450 | 411 | 0 | - | - | - | - | - | - | - |
 | [Our Life: Now & Forever](https://store.steampowered.com/app/1622130/) | 2026-11-27 | 538 | 539 | 532 | 521 | 507 | 502 | 494 | - | - | - | - | - | - | - | - |
@@ -1120,7 +1139,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Resequence: The Orchard](https://store.steampowered.com/app/4102120/) | 2026-11-20 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Resettle](https://store.steampowered.com/app/4972050/) | 2026-11-20 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Reshine](https://store.steampowered.com/app/4253570/) | 2026-11-26 | 276 | 274 | 273 | 271 | 262 | 253 | 251 | - | - | - | - | - | - | - | - |
-| [Resident Evil Veronica](https://store.steampowered.com/app/4824610/) | 2027-01-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Resident Evil Veronica](https://store.steampowered.com/app/4824610/) | 2027-01-01 | 5 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Resonance: A Plague Tale Legacy](https://store.steampowered.com/app/2713000/) | 2026-08-27 | 131 | 130 | 129 | 124 | 119 | 115 | 110 | 0 | - | - | - | - | - | - | - |
 | [ReStory: Chill Electronics Repairs](https://store.steampowered.com/app/3812600/) | 2026-08-06 | 66 | 66 | 64 | 61 | 58 | 55 | 51 | 0 | - | - | - | - | - | - | - |
 | [Retro Arcade Shop Simulator](https://store.steampowered.com/app/4010900/) | 2026-09-04 | - | - | - | - | - | 1965 | 1861 | 0 | - | - | - | - | - | - | - |
@@ -1267,7 +1286,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [SPRAWL zero](https://store.steampowered.com/app/3748520/) | 2026-09-08 | 490 | 490 | 482 | 478 | 473 | 471 | 466 | 0 | - | - | - | - | - | - | - |
 | [Spy Drops Gaiden](https://store.steampowered.com/app/4152490/) | 2026-10-12 | 1910 | 1909 | 1900 | 1898 | 1803 | 1715 | 1632 | 0 | - | - | - | - | - | - | - |
 | [Spyro™: A Realm Beyond](https://store.steampowered.com/app/4245560/) | 2027-04-02 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
-| [Squadron 42](https://store.steampowered.com/app/4045720/) | 2027-01-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| [Squadron 42](https://store.steampowered.com/app/4045720/) | 2027-01-01 | 137 | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Stackmon](https://store.steampowered.com/app/3729550/) | 2026-08-18 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [STAGE TOUR](https://store.steampowered.com/app/4452700/) | 2026-12-10 | - | 227 | 226 | 222 | 216 | 210 | 208 | - | - | - | - | - | - | - | - |
 | [Standard Procedures](https://store.steampowered.com/app/3585490/) | 2026-12-14 | 842 | 767 | 710 | 665 | 645 | 617 | 560 | - | - | - | - | - | - | - | - |
@@ -1371,6 +1390,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [The Inn Between](https://store.steampowered.com/app/1776200/) | 2026-08-31 | 1659 | 1624 | 1606 | 1590 | 1578 | 1565 | 1550 | 0 | - | - | - | - | - | - | - |
 | [The Kuon Island Nursery Rhyme Murders: Case Notes](https://store.steampowered.com/app/4729160/) | 2026-07-28 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [The Lantern of the Laughless Saint](https://store.steampowered.com/app/3849000/) | 2026-08-17 | 313 | 305 | 297 | 294 | 285 | 279 | 273 | 0 | - | - | - | - | - | - | - |
+| [The Last Blizzard](https://store.steampowered.com/app/5778650/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [The Last Disease Z](https://store.steampowered.com/app/1843400/) | 2026-08-21 | - | - | - | - | 1846 | 1720 | 1616 | 0 | - | - | - | - | - | - | - |
 | [The Last Flight](https://store.steampowered.com/app/3906460/) | 2026-10-12 | 1848 | 1846 | 1846 | 1845 | 1799 | 1750 | 1702 | 0 | - | - | - | - | - | - | - |
 | [The Last Match](https://store.steampowered.com/app/5089170/) | 2026-12-21 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -1395,6 +1415,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [The Planet Crafter - Magnetaris](https://store.steampowered.com/app/5478920/) | 2026-12-08 | 1074 | 1049 | - | 1008 | 979 | 949 | 900 | - | - | - | - | - | - | - | - |
 | [The Rabbit Haul](https://store.steampowered.com/app/2514330/) | 2026-09-21 | 1612 | 1576 | 1559 | 1536 | 1508 | 1490 | 1445 | 0 | - | - | - | - | - | - | - |
 | [The Ranchers](https://store.steampowered.com/app/1501310/) | 2026-07-30 | 146 | 144 | 143 | 143 | 143 | 138 | 133 | 0 | - | - | - | - | - | - | - |
+| [The Real Guest](https://store.steampowered.com/app/4669140/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [The Red Bells Lament](https://store.steampowered.com/app/4279300/) | 2026-11-18 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [The Regreening](https://store.steampowered.com/app/3419080/) | 2026-12-07 | 582 | 566 | 548 | - | 528 | 514 | - | - | - | - | - | - | - | - | - |
 | [The Relic: First Guardian](https://store.steampowered.com/app/2827820/) | 2026-07-31 | 340 | 332 | 329 | 320 | 307 | 295 | 283 | - | - | - | - | - | - | - | - |
@@ -1432,6 +1453,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Tiny Eden](https://store.steampowered.com/app/3375110/) | 2026-09-07 | 644 | 626 | 594 | 575 | 549 | 525 | 496 | 0 | - | - | - | - | - | - | - |
 | [Tiny Fortress](https://store.steampowered.com/app/4352900/) | 2026-12-10 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Titanic Escape Simulator™](https://store.steampowered.com/app/4645360/) | 2026-08-24 | 1408 | 1327 | 1248 | 1181 | 1098 | 1019 | 928 | 0 | - | - | - | - | - | - | - |
+| [TL;DR](https://store.steampowered.com/app/4758540/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [TOEM 2](https://store.steampowered.com/app/2900640/) | 2026-09-29 | 535 | 530 | 518 | 511 | 507 | 505 | 497 | 0 | - | - | - | - | - | - | - |
 | [Tokyo Valkyries](https://store.steampowered.com/app/4093240/) | 2026-07-08 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Tom the Postgirl](https://store.steampowered.com/app/2257440/) | 2026-10-29 | 1052 | 1028 | 1011 | 996 | 969 | 941 | 920 | - | - | - | - | - | - | - | - |
@@ -1446,6 +1468,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Total Blade: Mythology](https://store.steampowered.com/app/4427790/) | 2026-11-04 | - | - | - | - | - | - | 1905 | - | - | - | - | - | - | - | - |
 | [Total War: SHOGUN 2 - Complete Edition](https://store.steampowered.com/app/3846830/) | 2026-10-13 | 254 | 244 | 238 | 225 | 218 | 204 | 188 | 0 | - | - | - | - | - | - | - |
 | [Total War: WARHAMMER III - Nagash – Lords of the End Times](https://store.steampowered.com/app/3589650/) | 2026-09-24 | 1492 | 1479 | 1471 | 1467 | 1463 | 1461 | 1453 | 0 | - | - | - | - | - | - | - |
+| [Totally Qualified](https://store.steampowered.com/app/5631290/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Totally Safe Moon Project](https://store.steampowered.com/app/4339680/) | 2026-10-30 | 1160 | 1152 | 1149 | 1122 | 1107 | 1091 | 1061 | - | - | - | - | - | - | - | - |
 | [Toto's Journey](https://store.steampowered.com/app/3724300/) | 2026-11-18 | 742 | 716 | 685 | 656 | 607 | 531 | 480 | - | - | - | - | - | - | - | - |
 | [Touhou Brawl](https://store.steampowered.com/app/4486220/) | 2026-07-23 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
@@ -1461,6 +1484,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Traffic Architect](https://store.steampowered.com/app/5028050/) | 2026-11-03 | - | - | - | - | - | - | 1954 | - | - | - | - | - | - | - | - |
 | [Trafficity](https://store.steampowered.com/app/5185750/) | 2026-11-16 | 597 | 570 | 537 | 508 | 480 | 455 | 410 | - | - | - | - | - | - | - | - |
 | [Trails in the Sky 2nd Chapter](https://store.steampowered.com/app/4225980/) | 2026-09-16 | 211 | 210 | 206 | 206 | 205 | 202 | 195 | 0 | - | - | - | - | - | - | - |
+| [Train Keeper](https://store.steampowered.com/app/5625470/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Train Station Tycoon](https://store.steampowered.com/app/1565490/) | 2026-10-01 | - | - | - | - | - | 1871 | 1754 | 0 | - | - | - | - | - | - | - |
 | [Transport Fever 3](https://store.steampowered.com/app/3493540/) | 2026-09-29 | 82 | 81 | 80 | 79 | 77 | 76 | 76 | 0 | - | - | - | - | - | - | - |
 | [Trash Day](https://store.steampowered.com/app/3314580/) | 2026-10-13 | 231 | 228 | 227 | 220 | 212 | 207 | 196 | 0 | - | - | - | - | - | - | - |
@@ -1514,6 +1538,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [VHOLUME](https://store.steampowered.com/app/4131730/) | 2026-08-21 | 359 | 347 | 342 | 329 | 318 | 298 | 285 | 0 | - | - | - | - | - | - | - |
 | [Video Haven Saturday: Tidy Up the Video Store](https://store.steampowered.com/app/5569590/) | 2026-12-11 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Village in the Shade](https://store.steampowered.com/app/3934250/) | 2026-07-29 | 898 | 872 | 853 | 835 | 807 | 763 | 738 | 0 | - | - | - | - | - | - | - |
+| [Virtual Karting](https://store.steampowered.com/app/4651180/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Void Cargo: Equilibrium](https://store.steampowered.com/app/4319290/) | 2026-08-28 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Volvy’s Adventure: Reslimed](https://store.steampowered.com/app/4523120/) | 2026-11-19 | - | - | - | - | 1955 | 1892 | 1838 | - | - | - | - | - | - | - | - |
 | [VPet - Travel Pet](https://store.steampowered.com/app/2607340/) | 2026-12-24 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -1541,6 +1566,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Wartales - Expansion: Knights of Fardensa](https://store.steampowered.com/app/5473430/) | 2026-12-09 | 1902 | - | 1861 | 1813 | 1781 | 1722 | 1680 | - | - | - | - | - | - | - | - |
 | [Water TD](https://store.steampowered.com/app/5295330/) | 2026-11-13 | - | - | - | - | - | - | 1923 | - | - | - | - | - | - | - | - |
 | [Water You Doing?](https://store.steampowered.com/app/4429930/) | 2026-08-26 | 1341 | 1276 | 1213 | 1145 | 1067 | 941 | 841 | 0 | - | - | - | - | - | - | - |
+| [Waterscape Atlas](https://store.steampowered.com/app/5578110/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [WE ARE SO DEAD](https://store.steampowered.com/app/4796830/) | 2026-08-17 | 768 | 713 | 674 | 645 | 594 | 577 | 535 | 0 | - | - | - | - | - | - | - |
 | [We March as One](https://store.steampowered.com/app/5189160/) | 2026-11-13 | 1727 | 1678 | 1613 | 1512 | 1443 | 1381 | 1291 | - | - | - | - | - | - | - | - |
 | [We Were Here Tomorrow](https://store.steampowered.com/app/2315050/) | 2026-10-20 | 131 | 127 | 123 | 119 | 118 | 115 | 106 | 0 | - | - | - | - | - | - | - |
@@ -1561,6 +1587,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Winx Club - Moonlight Quest](https://store.steampowered.com/app/5189950/) | 2026-11-29 | 448 | 424 | 401 | 387 | 376 | 347 | 318 | - | - | - | - | - | - | - | - |
 | [Wish Impossible](https://store.steampowered.com/app/5183520/) | 2026-12-22 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Wish Upon A Llama](https://store.steampowered.com/app/2262630/) | 2026-12-09 | 502 | - | 489 | 484 | 478 | 465 | 446 | - | - | - | - | - | - | - | - |
+| [Wishknot](https://store.steampowered.com/app/5186140/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [Witch Cabin Cleanup](https://store.steampowered.com/app/4991240/) | 2026-10-12 | 1517 | 1514 | 1502 | 1501 | 1493 | 1463 | 1420 | 0 | - | - | - | - | - | - | - |
 | [Witch the Showdown](https://store.steampowered.com/app/3103620/) | 2026-11-18 | 1022 | 1007 | 983 | 960 | 914 | 871 | 829 | - | - | - | - | - | - | - | - |
 | [Witchkeeping](https://store.steampowered.com/app/5169710/) | 2026-11-23 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -1595,6 +1622,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | [Zoocatchers](https://store.steampowered.com/app/4781800/) | 2026-12-21 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [ΠΟΛΙΣ — Athens](https://store.steampowered.com/app/4864450/) | 2026-07-09 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
 | [Альтушка для скуфа: Скачать бесплатно](https://store.steampowered.com/app/3592160/) | 2026-07-30 | - | - | - | - | - | - | - | 0 | - | - | - | - | - | - | - |
+| [デス内見](https://store.steampowered.com/app/5796660/) | 2026-12-25 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [ユメザメの仮説](https://store.steampowered.com/app/3155670/) | 2026-12-18 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [三国模拟器之我有一个妙计](https://store.steampowered.com/app/4914860/) | 2026-08-01 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [不一样的合成：生生不息 Genesis: From Water to Stars](https://store.steampowered.com/app/4989850/) | 2026-12-17 | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
@@ -1808,6 +1836,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-21 | 5 | Reviews total | - | not_collected |  |
 | 2026-12-22 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-23 | 7 | Reviews total | - | not_collected |  |
+
+### 60 Days Adrift
+
+- AppID: `5461100`
+- Store: https://store.steampowered.com/app/5461100/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### 99Day Survival Guide
 
@@ -2758,6 +2811,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-30 | 5 | Reviews total | - | not_collected |  |
 | 2026-08-31 | 6 | Reviews total | - | not_collected |  |
 | 2026-09-01 | 7 | Reviews total | - | not_collected |  |
+
+### ALL PASSENGERS BUCKLE UP
+
+- AppID: `5604610`
+- Store: https://store.steampowered.com/app/5604610/
+- Release date: 2027-01-12
+- Steam release text: Jan 12, 2027
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2027-01-05 | -7 | Wishlist rank | - | not_collected |  |
+| 2027-01-06 | -6 | Wishlist rank | - | not_collected |  |
+| 2027-01-07 | -5 | Wishlist rank | - | not_collected |  |
+| 2027-01-08 | -4 | Wishlist rank | - | not_collected |  |
+| 2027-01-09 | -3 | Wishlist rank | - | not_collected |  |
+| 2027-01-10 | -2 | Wishlist rank | - | not_collected |  |
+| 2027-01-11 | -1 | Wishlist rank | - | not_collected |  |
+| 2027-01-12 | 0 | Reviews total | - | not_collected |  |
+| 2027-01-13 | 1 | Reviews total | - | not_collected |  |
+| 2027-01-14 | 2 | Reviews total | - | not_collected |  |
+| 2027-01-15 | 3 | Reviews total | - | not_collected |  |
+| 2027-01-16 | 4 | Reviews total | - | not_collected |  |
+| 2027-01-17 | 5 | Reviews total | - | not_collected |  |
+| 2027-01-18 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-19 | 7 | Reviews total | - | not_collected |  |
 
 ### Allogloom
 
@@ -3768,7 +3846,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
-| 2026-12-25 | -7 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -7 | Wishlist rank | 83 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -6 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -4 | Wishlist rank | - | not_collected |  |
@@ -3833,6 +3911,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-07-11 | 5 | Reviews total | - | not_collected |  |
 | 2026-07-12 | 6 | Reviews total | - | not_collected |  |
 | 2026-07-13 | 7 | Reviews total | - | not_collected |  |
+
+### ART NOIRE: Valentine
+
+- AppID: `5794040`
+- Store: https://store.steampowered.com/app/5794040/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Arteria
 
@@ -5184,6 +5287,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-09-15 | 6 | Reviews total | - | not_collected |  |
 | 2026-09-16 | 7 | Reviews total | - | not_collected |  |
 
+### Biathlon Manager 2027
+
+- AppID: `5590960`
+- Store: https://store.steampowered.com/app/5590960/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Bifröst: Prelude to the Storm
 
 - AppID: `3893230`
@@ -5949,7 +6077,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-23 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-24 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
-| 2026-12-25 | -1 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-26 | 0 | Reviews total | - | not_collected |  |
 | 2026-12-27 | 1 | Reviews total | - | not_collected |  |
 | 2026-12-28 | 2 | Reviews total | - | not_collected |  |
@@ -6959,6 +7087,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-16 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-17 | 7 | Reviews total | - | not_collected |  |
 
+### Cargo Days
+
+- AppID: `5811170`
+- Store: https://store.steampowered.com/app/5811170/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Carnival Hunt
 
 - AppID: `1181550`
@@ -7458,6 +7611,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-07-25 | 5 | Reviews total | - | not_collected |  |
 | 2026-07-26 | 6 | Reviews total | - | not_collected |  |
 | 2026-07-27 | 7 | Reviews total | - | not_collected |  |
+
+### Cave Crawler: Volume 2
+
+- AppID: `3754310`
+- Store: https://store.steampowered.com/app/3754310/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Caves of Qud: Diaspora
 
@@ -8734,6 +8912,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-10-20 | 6 | Reviews total | - | not_collected |  |
 | 2026-10-21 | 7 | Reviews total | - | not_collected |  |
 
+### Cozy Diamond Painting
+
+- AppID: `5673660`
+- Store: https://store.steampowered.com/app/5673660/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Cozy Game Restoration
 
 - AppID: `3581230`
@@ -9008,6 +9211,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-08 | 5 | Reviews total | - | not_collected |  |
 | 2026-12-09 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-10 | 7 | Reviews total | - | not_collected |  |
+
+### Crown & Claw
+
+- AppID: `5525960`
+- Store: https://store.steampowered.com/app/5525960/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Crown Siege
 
@@ -10558,6 +10786,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-11-18 | 5 | Reviews total | - | not_collected |  |
 | 2026-11-19 | 6 | Reviews total | - | not_collected |  |
 | 2026-11-20 | 7 | Reviews total | - | not_collected |  |
+
+### DiceTop: Virtual Tabletop Dice Roller
+
+- AppID: `5774740`
+- Store: https://store.steampowered.com/app/5774740/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Did You See That?
 
@@ -13983,6 +14236,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-18 | 5 | Reviews total | - | not_collected |  |
 | 2026-12-19 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-20 | 7 | Reviews total | - | not_collected |  |
+
+### Filthy Rich: Click Click Clean!
+
+- AppID: `5609820`
+- Store: https://store.steampowered.com/app/5609820/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### FINAL FANTASY RESONANCE
 
@@ -18121,7 +18399,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-23 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-24 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
-| 2026-12-25 | -4 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-26 | -3 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -2 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -1 | Wishlist rank | - | not_collected |  |
@@ -19668,7 +19946,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
-| 2026-12-25 | -7 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -7 | Wishlist rank | 52 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -6 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -4 | Wishlist rank | - | not_collected |  |
@@ -19925,7 +20203,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
-| 2026-12-25 | 0 | Reviews total | - | not_collected |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | 1 | Reviews total | - | not_collected |  |
 | 2026-12-27 | 2 | Reviews total | - | not_collected |  |
 | 2026-12-28 | 3 | Reviews total | - | not_collected |  |
@@ -20108,6 +20386,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-11-03 | 5 | Reviews total | - | not_collected |  |
 | 2026-11-04 | 6 | Reviews total | - | not_collected |  |
 | 2026-11-05 | 7 | Reviews total | - | not_collected |  |
+
+### Kingdom Puzzles
+
+- AppID: `5303230`
+- Store: https://store.steampowered.com/app/5303230/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Kingdom Rush 6: Genesis TD
 
@@ -20509,6 +20812,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-10-27 | 6 | Reviews total | - | not_collected |  |
 | 2026-10-28 | 7 | Reviews total | - | not_collected |  |
 
+### Lamplighters
+
+- AppID: `5769770`
+- Store: https://store.steampowered.com/app/5769770/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### LarsGadiel
 
 - AppID: `4341810`
@@ -20658,6 +20986,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-23 | 5 | Reviews total | - | not_collected |  |
 | 2026-08-24 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-25 | 7 | Reviews total | - | not_collected |  |
+
+### Lawless Streets
+
+- AppID: `3875930`
+- Store: https://store.steampowered.com/app/3875930/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Lawn Mowing Simulator 2
 
@@ -20984,6 +21337,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-24 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-25 | 7 | Reviews total | - | not_collected |  |
 
+### LIEDOKU
+
+- AppID: `5737360`
+- Store: https://store.steampowered.com/app/5737360/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Lighthouse of Madness
 
 - AppID: `1564060`
@@ -21234,6 +21612,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-23 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-24 | 7 | Reviews total | - | not_collected |  |
 
+### Little Lodger
+
+- AppID: `5836440`
+- Store: https://store.steampowered.com/app/5836440/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Little Re-collector
 
 - AppID: `3888480`
@@ -21319,7 +21722,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
 | 2026-12-24 | -7 | Wishlist rank | 1104 | ok | 2026-12-24T07:48:57.925Z |
-| 2026-12-25 | -6 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -6 | Wishlist rank | 1066 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -4 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -3 | Wishlist rank | - | not_collected |  |
@@ -21825,7 +22228,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -3 | Wishlist rank | 1433 | ok | 2026-12-22T07:54:03.818Z |
 | 2026-12-23 | -2 | Wishlist rank | 1395 | ok | 2026-12-23T07:46:08.864Z |
 | 2026-12-24 | -1 | Wishlist rank | 1366 | ok | 2026-12-24T07:48:57.925Z |
-| 2026-12-25 | 0 | Reviews total | - | not_collected |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | 1 | Reviews total | - | not_collected |  |
 | 2026-12-27 | 2 | Reviews total | - | not_collected |  |
 | 2026-12-28 | 3 | Reviews total | - | not_collected |  |
@@ -23768,7 +24171,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
-| 2026-12-25 | -7 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -7 | Wishlist rank | 32 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -6 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -4 | Wishlist rank | - | not_collected |  |
@@ -24209,6 +24612,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-10-07 | 6 | Reviews total | - | not_collected |  |
 | 2026-10-08 | 7 | Reviews total | - | not_collected |  |
 
+### Mulle Meck bygger bilar
+
+- AppID: `5633780`
+- Store: https://store.steampowered.com/app/5633780/
+- Release date: 2026-12-01
+- Steam release text: December 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-11-24 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-25 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-26 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-27 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-28 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-29 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-11-30 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-01 | 0 | Reviews total | - | not_collected |  |
+| 2026-12-02 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-03 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-04 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-05 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-06 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-07 | 6 | Reviews total | - | not_collected |  |
+| 2026-12-08 | 7 | Reviews total | - | not_collected |  |
+
 ### Muri: Wildwoods
 
 - AppID: `3284200`
@@ -24258,6 +24686,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-09-30 | 5 | Reviews total | - | not_collected |  |
 | 2026-10-01 | 6 | Reviews total | - | not_collected |  |
 | 2026-10-02 | 7 | Reviews total | - | not_collected |  |
+
+### Museum Curator
+
+- AppID: `5790540`
+- Store: https://store.steampowered.com/app/5790540/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### MUV-LUV GIRLS GARDEN Mellow Days
 
@@ -25659,6 +26112,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-07-13 | 6 | Reviews total | - | not_collected |  |
 | 2026-07-14 | 7 | Reviews total | - | not_collected |  |
 
+### NULL
+
+- AppID: `4380220`
+- Store: https://store.steampowered.com/app/4380220/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Obey Me! Sinner's Choice: Lucifer
 
 - AppID: `4444800`
@@ -26308,6 +26786,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-04 | 5 | Reviews total | - | not_collected |  |
 | 2026-12-05 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-06 | 7 | Reviews total | - | not_collected |  |
+
+### Osoroku
+
+- AppID: `4752680`
+- Store: https://store.steampowered.com/app/4752680/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Osta
 
@@ -29093,7 +29596,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
-| 2026-12-25 | -7 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -7 | Wishlist rank | 5 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -6 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -4 | Wishlist rank | - | not_collected |  |
@@ -32768,7 +33271,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 
 | Date | Offset | Metric | Value | Status | Captured at |
 | --- | ---: | --- | ---: | --- | --- |
-| 2026-12-25 | -7 | Wishlist rank | - | not_collected |  |
+| 2026-12-25 | -7 | Wishlist rank | 137 | ok | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | -6 | Wishlist rank | - | not_collected |  |
 | 2026-12-27 | -5 | Wishlist rank | - | not_collected |  |
 | 2026-12-28 | -4 | Wishlist rank | - | not_collected |  |
@@ -35359,6 +35862,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-23 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-24 | 7 | Reviews total | - | not_collected |  |
 
+### The Last Blizzard
+
+- AppID: `5778650`
+- Store: https://store.steampowered.com/app/5778650/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### The Last Disease Z
 
 - AppID: `1843400`
@@ -35958,6 +36486,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-04 | 5 | Reviews total | - | not_collected |  |
 | 2026-08-05 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-06 | 7 | Reviews total | - | not_collected |  |
+
+### The Real Guest
+
+- AppID: `4669140`
+- Store: https://store.steampowered.com/app/4669140/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### The Red Bells Lament
 
@@ -36884,6 +37437,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-30 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-31 | 7 | Reviews total | - | not_collected |  |
 
+### TL;DR
+
+- AppID: `4758540`
+- Store: https://store.steampowered.com/app/4758540/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### TOEM 2
 
 - AppID: `2900640`
@@ -37233,6 +37811,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-09-29 | 5 | Reviews total | - | not_collected |  |
 | 2026-09-30 | 6 | Reviews total | - | not_collected |  |
 | 2026-10-01 | 7 | Reviews total | - | not_collected |  |
+
+### Totally Qualified
+
+- AppID: `5631290`
+- Store: https://store.steampowered.com/app/5631290/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Totally Safe Moon Project
 
@@ -37608,6 +38211,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-09-21 | 5 | Reviews total | - | not_collected |  |
 | 2026-09-22 | 6 | Reviews total | - | not_collected |  |
 | 2026-09-23 | 7 | Reviews total | - | not_collected |  |
+
+### Train Keeper
+
+- AppID: `5625470`
+- Store: https://store.steampowered.com/app/5625470/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Train Station Tycoon
 
@@ -38450,7 +39078,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
-| 2026-12-25 | 0 | Reviews total | - | not_collected |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | 1 | Reviews total | - | not_collected |  |
 | 2026-12-27 | 2 | Reviews total | - | not_collected |  |
 | 2026-12-28 | 3 | Reviews total | - | not_collected |  |
@@ -38933,6 +39561,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-03 | 5 | Reviews total | - | not_collected |  |
 | 2026-08-04 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-05 | 7 | Reviews total | - | not_collected |  |
+
+### Virtual Karting
+
+- AppID: `4651180`
+- Store: https://store.steampowered.com/app/4651180/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### Void Cargo: Equilibrium
 
@@ -39609,6 +40262,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-09-01 | 6 | Reviews total | - | not_collected |  |
 | 2026-09-02 | 7 | Reviews total | - | not_collected |  |
 
+### Waterscape Atlas
+
+- AppID: `5578110`
+- Store: https://store.steampowered.com/app/5578110/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### WE ARE SO DEAD
 
 - AppID: `4796830`
@@ -40109,6 +40787,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-15 | 6 | Reviews total | - | not_collected |  |
 | 2026-12-16 | 7 | Reviews total | - | not_collected |  |
 
+### Wishknot
+
+- AppID: `5186140`
+- Store: https://store.steampowered.com/app/5186140/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
+
 ### Witch Cabin Cleanup
 
 - AppID: `4991240`
@@ -40400,7 +41103,7 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
 | 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
-| 2026-12-25 | 0 | Reviews total | - | not_collected |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
 | 2026-12-26 | 1 | Reviews total | - | not_collected |  |
 | 2026-12-27 | 2 | Reviews total | - | not_collected |  |
 | 2026-12-28 | 3 | Reviews total | - | not_collected |  |
@@ -40958,6 +41661,31 @@ This report tracks games from Steam Popular Upcoming. Wishlist rank values are m
 | 2026-08-04 | 5 | Reviews total | - | not_collected |  |
 | 2026-08-05 | 6 | Reviews total | - | not_collected |  |
 | 2026-08-06 | 7 | Reviews total | - | not_collected |  |
+
+### デス内見
+
+- AppID: `5796660`
+- Store: https://store.steampowered.com/app/5796660/
+- Release date: 2026-12-25
+- Steam release text: Dec 25, 2026
+
+| Date | Offset | Metric | Value | Status | Captured at |
+| --- | ---: | --- | ---: | --- | --- |
+| 2026-12-18 | -7 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-19 | -6 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-20 | -5 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-21 | -4 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-22 | -3 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-23 | -2 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-24 | -1 | Wishlist rank | - | not_in_captured_wishlist_ranking |  |
+| 2026-12-25 | 0 | Reviews total | - | not_collected | 2026-12-25T08:00:27.628Z |
+| 2026-12-26 | 1 | Reviews total | - | not_collected |  |
+| 2026-12-27 | 2 | Reviews total | - | not_collected |  |
+| 2026-12-28 | 3 | Reviews total | - | not_collected |  |
+| 2026-12-29 | 4 | Reviews total | - | not_collected |  |
+| 2026-12-30 | 5 | Reviews total | - | not_collected |  |
+| 2026-12-31 | 6 | Reviews total | - | not_collected |  |
+| 2027-01-01 | 7 | Reviews total | - | not_collected |  |
 
 ### ユメザメの仮説
 
